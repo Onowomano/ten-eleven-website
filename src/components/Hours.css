@@ -1,0 +1,37 @@
+.hours {
+  margin-top: calc(81.6 * var(--u));
+}
+
+.hours__table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-family: var(--font-cn);
+  font-size: calc(20 * var(--t));
+  line-height: calc(24 * var(--t));
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.hours__table th,
+.hours__table td {
+  padding: calc(20 * var(--u));
+  font-weight: 400;
+  text-align: left;
+}
+
+.hours__table tr:not(:last-child) {
+  border-bottom: 1px solid var(--ivory);
+}
+
+@media (min-width: 900px) {
+  .hours {
+    width: calc(919 * var(--u));
+    margin-top: calc(84 * var(--u));
+  }
+
+  .hours__table {
+    font-size: max(13px, calc(20 * var(--u)));
+    line-height: max(16px, calc(24 * var(--u)));
+  }
+}

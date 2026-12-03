@@ -1,0 +1,65 @@
+.footer {
+  overflow: hidden;
+}
+
+.footer__info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(64 * var(--u));
+  margin-top: calc(70.7 * var(--u));
+  font-size: calc(20 * var(--t));
+  line-height: calc(24 * var(--t));
+  letter-spacing: -0.02em;
+  text-align: center;
+}
+
+.footer__col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(13 * var(--u));
+  font-style: normal;
+}
+
+/* The oversized wordmark bleeds off the bottom (and, on mobile, the sides). */
+.footer__wordmark {
+  height: calc(154.9 * var(--u));
+  margin-top: calc(185.1 * var(--u));
+}
+
+.footer__wordmark img {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: calc(895.1 * var(--u));
+  max-width: none;
+  height: auto;
+  translate: calc(-50% + 113.1 * var(--u)) 0;
+}
+
+@media (min-width: 900px) {
+  .footer__info {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: center;
+    gap: calc(118 * var(--u));
+    margin-top: calc(95.25 * var(--u));
+    font-size: max(14px, calc(20 * var(--u)));
+    line-height: max(17px, calc(24 * var(--u)));
+  }
+
+  .footer__col {
+    width: calc(382.4 * var(--u));
+  }
+
+  .footer__wordmark {
+    height: calc(257 * var(--u));
+    margin-top: calc(48 * var(--u));
+  }
+
+  .footer__wordmark img {
+    width: calc(1486.1 * var(--u));
+    translate: -50% 0;
+  }
+}

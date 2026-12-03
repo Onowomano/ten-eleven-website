@@ -1,0 +1,76 @@
+.gallery {
+  width: calc(351.3 * var(--u));
+  margin: calc(55 * var(--u)) auto 0;
+}
+
+.gallery__track {
+  display: flex;
+  flex-direction: column;
+  gap: calc(12 * var(--u));
+}
+
+.gallery__item {
+  margin: 0;
+}
+
+.gallery__item img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.gallery__item--clone {
+  display: none;
+}
+
+@media (min-width: 900px) {
+  .gallery {
+    width: auto;
+    margin-top: calc(145.4 * var(--u));
+    overflow: hidden;
+  }
+
+  .gallery__track {
+    flex-direction: row;
+    gap: 0;
+    width: max-content;
+    margin-left: calc(-39 * var(--u));
+    animation: gallery-drift 60s linear infinite;
+  }
+
+  .gallery:hover .gallery__track {
+    animation-play-state: paused;
+  }
+
+  .gallery__item,
+  .gallery__item--clone {
+    display: block;
+    flex: none;
+    width: calc(462 * var(--u));
+    /* Trailing gap on every item keeps the -50% loop seamless. */
+    margin-right: calc(56 * var(--u));
+  }
+}
+
+@keyframes gallery-drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* No drifting: let people scroll the row themselves instead. */
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) {
+  .gallery {
+    overflow-x: auto;
+  }
+
+  .gallery__track {
+    animation: none;
+    margin-left: 0;
+  }
+
+  .gallery__item--clone {
+    display: none;
+  }
+}

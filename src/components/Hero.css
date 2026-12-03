@@ -1,0 +1,114 @@
+/*
+  Above the fold: the photo's height is capped so the header, photo,
+  headline and tagline all fit in the smallest viewport height (svh, i.e.
+  with mobile browser chrome showing). On tall screens it stays at its
+  Figma size; on short ones it shrinks (down to a floor) and the headline
+  follows it.
+
+  --header-h  height of the header above (see Header.css)
+  --hero-pad  gap between header and photo
+  --below     space reserved under the photo (tagline on mobile + breathing room)
+*/
+.hero {
+  --header-h: calc(81 * var(--u));
+  --hero-pad: calc(125 * var(--u));
+  --below: calc(8.4 * var(--u) + 6 * 16 * var(--t) + 16 * var(--u));
+  --img-h-max: calc(410 * var(--u));
+  --img-h-min: calc(260 * var(--u));
+  --vh: 100vh;
+  --img-h: clamp(
+    var(--img-h-min),
+    var(--vh) - var(--header-h) - var(--hero-pad) - var(--below),
+    var(--img-h-max)
+  );
+
+  padding-top: var(--hero-pad);
+}
+
+@supports (height: 100svh) {
+  .hero {
+    --vh: 100svh;
+  }
+}
+
+.hero__image {
+  width: calc(var(--img-h) * 687 / 916);
+  margin-inline: auto;
+}
+
+.hero__image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 687 / 916;
+  object-fit: cover;
+}
+
+/* The headline deliberately overlaps the photo. */
+.hero__title {
+  position: absolute;
+  z-index: 1;
+  top: calc(89.5 * var(--u));
+  left: calc(20 * var(--u));
+  width: calc(255.2 * var(--u));
+  font-family: var(--font-cn);
+  font-size: calc(26.35 * var(--t));
+  line-height: calc(28 * var(--t));
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  animation: hero-title-in 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.hero__tagline {
+  width: calc(110.7 * var(--u));
+  margin: calc(8.4 * var(--u)) 0 0 calc(227 * var(--u));
+  font-size: calc(13.33 * var(--t));
+  line-height: calc(16 * var(--t));
+  letter-spacing: -0.02em;
+}
+
+@keyframes hero-title-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}
+
+@media (min-width: 900px) {
+  .hero {
+    --header-h: calc(111.6 * var(--u));
+    /* Figma gap is 101.4; give some back on shorter screens. */
+    --hero-pad: clamp(calc(40 * var(--u)), var(--vh) * 0.08, calc(101.4 * var(--u)));
+    --below: calc(32 * var(--u));
+    --img-h-max: calc(916 * var(--u));
+    --img-h-min: calc(480 * var(--u));
+  }
+
+  /*
+    In Figma the headline starts 415px down the 916px photo (~45.3%);
+    keep that proportion as the photo scales.
+  */
+  .hero__title {
+    top: calc(var(--hero-pad) + var(--img-h) * 0.453);
+    left: calc(111.2 * var(--u));
+    width: calc(620 * var(--u));
+    font-size: calc(64 * var(--u));
+    line-height: calc(68 * var(--u));
+  }
+
+  /* Sits to the right of the photo, bottom-aligned with it. */
+  .hero__tagline {
+    position: absolute;
+    bottom: 0;
+    left: calc(1091.5 * var(--u));
+    width: calc(166 * var(--u));
+    margin: 0;
+    font-size: calc(20 * var(--u));
+    line-height: calc(24 * var(--u));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__title {
+    animation: none;
+  }
+}

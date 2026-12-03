@@ -1,0 +1,68 @@
+/*
+  All numbers are the desktop Figma group (1334 x 783) in --s units.
+  Mobile draws the same arrangement at 28% scale.
+*/
+.combs {
+  --s: calc(0.28 * var(--u));
+  position: relative;
+  width: calc(1334.3 * var(--s));
+  height: calc(783.2 * var(--s));
+  margin: calc(168 * var(--u)) auto 0;
+}
+
+.combs__slot {
+  position: absolute;
+  display: grid;
+  place-items: center;
+}
+
+.combs__slot img {
+  max-width: none;
+  height: auto;
+}
+
+/* Wide-tooth comb, tilted left. */
+.combs__slot--wide {
+  left: 0;
+  top: calc(53.2 * var(--s));
+  width: calc(581.2 * var(--s));
+  height: calc(699 * var(--s));
+}
+
+.combs__slot--wide img {
+  width: calc(458.3 * var(--s));
+  rotate: -12.61deg;
+}
+
+/* Paddle brush, upright in the middle. */
+.combs__slot--brush {
+  left: calc(422.9 * var(--s));
+  top: calc(11.4 * var(--s));
+  width: calc(420.4 * var(--s));
+  height: calc(753.3 * var(--s));
+}
+
+.combs__slot--brush img {
+  width: 100%;
+}
+
+/* Afro pick, tilted right. */
+.combs__slot--pick {
+  left: calc(698.2 * var(--s));
+  top: 0;
+  width: calc(636 * var(--s));
+  height: calc(783.2 * var(--s));
+}
+
+.combs__slot--pick img {
+  width: calc(382.8 * var(--s));
+  rotate: 24.91deg;
+}
+
+@media (min-width: 900px) {
+  .combs {
+    --s: var(--u);
+    /* In Figma the group sits slightly right of center. */
+    margin: calc(93.5 * var(--u)) 0 0 calc(50% - 633.1 * var(--u));
+  }
+}
