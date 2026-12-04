@@ -1,0 +1,95 @@
+/*
+  Sized in fixed px, not --u: it is UI chrome that opens at the pointer, and
+  should stay readable at every desktop width rather than scale with the page.
+*/
+.brand-menu {
+  position: fixed;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  width: 265px;
+  background: var(--ivory);
+  color: var(--charcoal);
+  box-shadow: 0 12px 32px rgba(26, 26, 24, 0.24);
+  transform-origin: top left;
+  animation: brand-menu-in 140ms ease-out;
+}
+
+.brand-menu__item {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 14px;
+  border-bottom: 1px solid rgba(26, 26, 24, 0.06);
+  font-family: var(--font-body);
+  transition: background-color 150ms ease;
+}
+
+.brand-menu__item:last-child {
+  border-bottom: 0;
+}
+
+.brand-menu__icon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  transition: transform 200ms ease;
+}
+
+.brand-menu__label {
+  flex: 1;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 18px;
+  letter-spacing: -0.02em;
+}
+
+.brand-menu__format {
+  font-size: 13px;
+  line-height: 14px;
+  color: var(--maroon);
+  white-space: nowrap;
+}
+
+/* Hover / keyboard focus: a faint oxblood wash, and the arrow dips toward the tray. */
+.brand-menu__item:hover,
+.brand-menu__item:focus-visible {
+  background: rgba(78, 0, 0, 0.07);
+}
+
+.brand-menu__item:hover .brand-menu__icon,
+.brand-menu__item:focus-visible .brand-menu__icon {
+  transform: translateY(2px);
+}
+
+.brand-menu__item:active {
+  background: rgba(78, 0, 0, 0.12);
+}
+
+.brand-menu__item:focus-visible {
+  outline: 2px solid var(--maroon);
+  outline-offset: -2px;
+}
+
+@keyframes brand-menu-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .brand-menu {
+    animation: none;
+  }
+
+  .brand-menu__item,
+  .brand-menu__icon {
+    transition: none;
+  }
+
+  .brand-menu__item:hover .brand-menu__icon,
+  .brand-menu__item:focus-visible .brand-menu__icon {
+    transform: none;
+  }
+}

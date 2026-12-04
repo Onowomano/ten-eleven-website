@@ -2,10 +2,10 @@ import Reveal from './Reveal.jsx'
 import './Gallery.css'
 
 const PHOTOS = [
-  { src: '/shop-1.png', alt: 'Gold reception desk and balloons beneath the ten eleven sign' },
-  { src: '/shop-2.png', alt: 'Cream bow-shaped balloons in front of the ten eleven sign' },
-  { src: '/shop-3.png', alt: 'Wigs displayed on mannequin heads against a peach wall' },
-  { src: '/shop-4.png', alt: 'A velvet bow tied across the salon’s glass door' },
+  { src: '/images/gallery/shop-1.webp', alt: 'Gold reception desk and balloons beneath the ten eleven sign' },
+  { src: '/images/gallery/shop-2.webp', alt: 'Cream bow-shaped balloons in front of the ten eleven sign' },
+  { src: '/images/gallery/shop-3.webp', alt: 'Wigs displayed on mannequin heads against a peach wall' },
+  { src: '/images/gallery/shop-4.webp', alt: 'A velvet bow tied across the salon’s glass door' },
 ]
 
 // Desktop: an endless, slowly drifting row (the set is rendered twice so the

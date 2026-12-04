@@ -29,7 +29,7 @@ export default function Footer() {
         </nav>
       </Reveal>
       <div className="footer__wordmark frame" aria-hidden="true">
-        <img src="/brand-wordmark.svg" alt="" width="135" height="25" loading="lazy" />
+        <img src="/images/brand/wordmark.svg" alt="" width="135" height="25" loading="lazy" />
       </div>
     </footer>
   )

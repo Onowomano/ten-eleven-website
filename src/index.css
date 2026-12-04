@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'TeX Gyre Heros';
-  src: url('/texgyreheros-regular.otf') format('opentype');
+  src: url('/fonts/texgyreheros-regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
   font-family: 'TeX Gyre Heros Cn';
-  src: url('/texgyreheroscn-regular.otf') format('opentype');
+  src: url('/fonts/texgyreheroscn-regular.otf') format('opentype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -25,6 +25,7 @@
   --maroon: #4e0000;
   --ivory: #f5f0e8;
   --gold: #c5a983;
+  --charcoal: #1a1a18;
 
   --font-body: 'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-cn: 'TeX Gyre Heros Cn', 'Helvetica Neue', Helvetica, Arial, sans-serif;
