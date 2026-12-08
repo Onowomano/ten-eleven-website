@@ -1,11 +1,17 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { Fragment, useEffect, useId, useRef, useState } from 'react'
 /*
-  Each entry is { question, answer }, the same shape a Google Sheet with
-  "question" and "answer" columns would give. Answers are plain text with:
+  The questions come from a Google Sheet (see data/faqSheet.js). The build
+  copies it into faqs.json, so the page ships with them; once the page is
+  up, the sheet is read again so edits show without a redeploy. If that
+  fails or the sheet has nothing usable, the built-in copy stays.
+
+  Answers are plain text, and may use:
     {hours}, {address}   filled in from site.js, so they never drift
     [text](book)         a link; the name in brackets is a key of LINKS
+    line breaks          kept as line breaks
 */
 import FAQS from '../data/faqs.json'
+import { fetchFaqs } from '../data/faqSheet.js'
 import { ADDRESS, HOURS_SENTENCE, LINKS } from '../site.js'
 import Reveal from './Reveal.jsx'
 import './Faq.css'
@@ -17,15 +23,15 @@ const MORPH_BLUR = [{ filter: 'blur(0)' }, { filter: 'blur(1.5px)' }, { filter: 
 const FIELDS = { hours: HOURS_SENTENCE, address: ADDRESS.full }
 const LINK = /\[([^\]]+)\]\((\w+)\)/g
 
-function Answer({ text }) {
-  const filled = text.replace(/\{(\w+)\}/g, (match, key) => FIELDS[key] ?? match)
+function Line({ text }) {
   // split() with capture groups gives [text, label, key, text, label, key, …].
-  const parts = filled.split(LINK)
+  const parts = text.split(LINK)
   const out = []
   for (let i = 0; i < parts.length; i += 3) {
     if (parts[i]) out.push(parts[i])
     const [label, key] = [parts[i + 1], parts[i + 2]]
     if (label === undefined) continue
+    // Only the site's own links; an unknown name shows as plain text.
     const href = LINKS[key]
     out.push(
       href ? (
@@ -37,7 +43,45 @@ function Answer({ text }) {
       ),
     )
   }
-  return <p>{out}</p>
+  return out
+}
+
+function Answer({ text }) {
+  // An unknown {name} is dropped rather than shown to visitors.
+  const filled = text.replace(/\{(\w+)\}/g, (match, key) => FIELDS[key] ?? '')
+  const lines = filled.split('\n')
+  return (
+    <p>
+      {lines.map((line, i) => (
+        <Fragment key={i}>
+          {i > 0 && <br />}
+          <Line text={line} />
+        </Fragment>
+      ))}
+    </p>
+  )
+}
+
+// Same questions in the same order, same answers.
+const sameFaqs = (a, b) =>
+  a.length === b.length && a.every((f, i) => f.question === b[i].question && f.answer === b[i].answer)
+
+function useFaqs() {
+  // Starts from the built-in copy so the page matches its prerendered HTML.
+  const [faqs, setFaqs] = useState(FAQS)
+  useEffect(() => {
+    const ctrl = new AbortController()
+    fetchFaqs({ signal: ctrl.signal })
+      .then(({ faqs: fresh, problems }) => {
+        if (problems.length) console.warn('FAQ sheet:', ...problems)
+        if (fresh.length) setFaqs((cur) => (sameFaqs(cur, fresh) ? cur : fresh))
+      })
+      .catch((err) => {
+        if (!ctrl.signal.aborted) console.warn('FAQ sheet: kept the built-in questions.', err.message)
+      })
+    return () => ctrl.abort()
+  }, [])
+  return faqs
 }
 
 function Icon({ open }) {
@@ -74,6 +118,7 @@ export default function Faq() {
   const id = useId()
   // One answer open at a time; the first starts open, as in the design.
   const [openIndex, setOpenIndex] = useState(0)
+  const faqs = useFaqs()
 
   return (
     <section id="faq" className="faq" aria-labelledby={`${id}-title`}>
@@ -82,7 +127,7 @@ export default function Faq() {
           Got questions?
         </h2>
         <div className="faq__list">
-          {FAQS.map(({ question, answer }, i) => {
+          {faqs.map(({ question, answer }, i) => {
             const open = i === openIndex
             return (
               <div key={question} className={`faq__item ${open ? 'is-open' : ''}`}>

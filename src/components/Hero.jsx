@@ -75,7 +75,8 @@ export default function Hero() {
   return (
     <section id="home" ref={root} className="hero">
       <h1 className="hero__title">
-        Premium hair salon in Victoria Island, Lagos.
+        A premium salon rooted in craft, creativity and community without
+        sacrificing care.
       </h1>
       {/* Wiped in top to bottom by revealImage() rather than faded, so the
           page's largest paint is never transparent. */}
