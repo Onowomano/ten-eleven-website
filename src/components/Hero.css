@@ -1,20 +1,18 @@
 /*
-  Above the fold: the photo's height is capped so the header, photo,
-  headline and tagline all fit in the smallest viewport height (svh, i.e.
-  with mobile browser chrome showing). On tall screens it stays at its
-  Figma size; on short ones it shrinks (down to a floor) and the headline
-  follows it.
+  Above the fold: the photo's height (--img-h) is capped so the header,
+  photo and button fit in the smallest viewport height (svh, i.e. with mobile
+  browser chrome showing). On tall screens it stays at its Figma size; on
+  short ones it shrinks, down to a floor. The text around it is placed in
+  proportion to the photo so the composition holds as it scales.
 
-  --header-h  height of the header above (see Header.css)
   --hero-pad  gap between header and photo
-  --below     space reserved under the photo (tagline on mobile + breathing room)
+  --below     space kept under the photo for the button row
 */
 .hero {
-  --header-h: calc(81 * var(--u));
-  --hero-pad: calc(125 * var(--u));
-  --below: calc(8.4 * var(--u) + 6 * 16 * var(--t) + 16 * var(--u));
+  --hero-pad: calc(110 * var(--u));
+  --below: calc(96 * var(--u));
   --img-h-max: calc(410 * var(--u));
-  --img-h-min: calc(260 * var(--u));
+  --img-h-min: calc(300 * var(--u));
   --vh: 100vh;
   --img-h: clamp(
     var(--img-h-min),
@@ -22,7 +20,8 @@
     var(--img-h-max)
   );
 
-  padding-top: var(--hero-pad);
+  position: relative;
+  padding: var(--hero-pad) 0 calc(91 * var(--u));
 }
 
 @supports (height: 100svh) {
@@ -32,24 +31,24 @@
 }
 
 .hero__image {
-  width: calc(var(--img-h) * 687 / 916);
+  width: calc(var(--img-h) * 0.75);
   margin-inline: auto;
 }
 
 .hero__image img {
   width: 100%;
   height: auto;
-  aspect-ratio: 687 / 916;
+  aspect-ratio: 3 / 4;
   object-fit: cover;
 }
 
-/* The headline deliberately overlaps the photo. */
+/* The headline deliberately overlaps the top of the photo. */
 .hero__title {
   position: absolute;
   z-index: 1;
-  top: calc(89.5 * var(--u));
-  left: calc(20 * var(--u));
-  width: calc(255.2 * var(--u));
+  top: calc(var(--hero-pad) - 29.5 * var(--u));
+  left: calc(50% - 167.5 * var(--u));
+  width: calc(212 * var(--u));
   font-family: var(--font-cn);
   font-size: calc(26.35 * var(--t));
   line-height: calc(28 * var(--t));
@@ -57,55 +56,84 @@
   text-transform: uppercase;
 }
 
+/* Mobile: BOOK on the left, tagline on the right, under the photo. */
+.hero__meta {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  align-items: flex-start;
+  width: calc(335 * var(--u));
+  margin: calc(24 * var(--u)) auto 0;
+}
+
 .hero__tagline {
-  width: calc(110.7 * var(--u));
-  margin: calc(8.4 * var(--u)) 0 0 calc(227 * var(--u));
-  font-size: calc(13.33 * var(--t));
+  width: calc(154 * var(--u));
+  font-size: calc(14 * var(--t));
   line-height: calc(16 * var(--t));
   letter-spacing: -0.02em;
 }
 
+.hero__cta {
+  margin-top: calc(8 * var(--u));
+}
+
 @media (min-width: 900px) {
   .hero {
-    --header-h: calc(111.6 * var(--u));
-    /* Figma gap is 101.4; give some back on shorter screens. */
-    --hero-pad: clamp(calc(40 * var(--u)), var(--vh) * 0.08, calc(101.4 * var(--u)));
-    --below: calc(32 * var(--u));
-    --img-h-max: calc(916 * var(--u));
-    --img-h-min: calc(480 * var(--u));
+    --hero-pad: calc(50 * var(--u));
+    --below: calc(110 * var(--u));
+    --img-h-max: calc(576.2 * var(--u));
+    --img-h-min: calc(420 * var(--u));
+
+    padding-bottom: calc(125 * var(--u));
   }
 
-  /*
-    In Figma the headline starts 415px down the 916px photo (~45.3%);
-    keep that proportion as the photo scales.
-  */
+  /* Desktop: headline and button to the left of the photo, tagline to the
+     right. The ratios are each one's Figma position down the 576px photo. */
   .hero__title {
-    top: calc(var(--hero-pad) + var(--img-h) * 0.453);
-    left: calc(111.2 * var(--u));
-    width: calc(620 * var(--u));
+    top: calc(var(--hero-pad) + var(--img-h) * 0.477);
+    left: calc(50% - 620 * var(--u));
+    width: calc(493.8 * var(--u));
+    translate: 0 -50%;
     font-size: calc(64 * var(--u));
     line-height: calc(68 * var(--u));
   }
 
-  /* Sits to the right of the photo, bottom-aligned with it. */
+  .hero__meta {
+    display: block;
+    width: auto;
+    margin: 0;
+  }
+
   .hero__tagline {
     position: absolute;
-    bottom: 0;
-    left: calc(1091.5 * var(--u));
-    width: calc(166 * var(--u));
-    margin: 0;
+    right: calc(50% - 620 * var(--u));
+    bottom: calc(125 * var(--u) + var(--img-h) * 0.099);
+    width: calc(277 * var(--u));
     font-size: calc(20 * var(--u));
-    line-height: calc(24 * var(--u));
+    line-height: calc(26 * var(--u));
+    text-align: right;
+  }
+
+  .hero__cta {
+    position: absolute;
+    top: calc(var(--hero-pad) + var(--img-h) * 0.9566);
+    left: calc(50% - 620 * var(--u));
+    margin: 0;
   }
 }
 
 /*
   Text reveal (Hero.jsx, GSAP SplitText): hidden until the lines are split,
-  so the unsplit text never flashes. Reduced motion skips all of it.
+  so the unsplit text never flashes. The photo starts fully clipped and is
+  wiped open from the top. Reduced motion skips all of it.
 */
 @media (prefers-reduced-motion: no-preference) {
   .hero__title,
   .hero__tagline {
     visibility: hidden;
+  }
+
+  .hero__image {
+    clip-path: inset(0% 0% 100% 0%);
   }
 }

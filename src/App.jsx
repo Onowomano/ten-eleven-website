@@ -1,9 +1,10 @@
 import Combs from './components/Combs.jsx'
+import Faq from './components/Faq.jsx'
 import Footer from './components/Footer.jsx'
 import Gallery from './components/Gallery.jsx'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
-import Hours from './components/Hours.jsx'
+import Services from './components/Services.jsx'
 
 export default function App() {
   return (
@@ -11,8 +12,9 @@ export default function App() {
       <Header />
       <main>
         <Hero />
-        <Hours />
+        <Services />
         <Gallery />
+        <Faq />
         <Combs />
       </main>
       <Footer />

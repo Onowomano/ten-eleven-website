@@ -1,11 +1,12 @@
-import { useRef } from 'react'
-import gsap from 'gsap'
-import { SplitText } from 'gsap/SplitText'
-import { useGSAP } from '@gsap/react'
-import Reveal from './Reveal.jsx'
-import './Hero.css'
+import { useRef } from "react";
+import gsap from "gsap";
+import { SplitText } from "gsap/SplitText";
+import { useGSAP } from "@gsap/react";
+import { LINKS } from "../site.js";
+import Button from "./Button.jsx";
+import "./Hero.css";
 
-gsap.registerPlugin(SplitText, useGSAP)
+gsap.registerPlugin(SplitText, useGSAP);
 
 /*
   Splits an element into masked words and slides each word up into view, one
@@ -15,43 +16,70 @@ gsap.registerPlugin(SplitText, useGSAP)
 */
 function revealWords(target, { delay = 0, stagger = 0.06 } = {}) {
   return SplitText.create(target, {
-    type: 'words',
-    mask: 'words',
+    type: "words",
+    mask: "words",
     autoSplit: true,
     onSplit(self) {
-      gsap.set(target, { visibility: 'visible' })
+      gsap.set(target, { visibility: "visible" });
       return gsap.from(self.words, {
         yPercent: 110,
         duration: 0.9,
-        ease: 'expo.out',
+        ease: "expo.out",
         stagger,
         delay,
-      })
+      });
     },
-  })
+  });
+}
+
+/*
+  Wipes the photo in from top to bottom by animating its clip-path. Waits for
+  the image to decode so the wipe never plays over an empty box.
+*/
+function revealImage(wrap) {
+  const img = wrap.querySelector("img");
+  const play = () =>
+    gsap.fromTo(
+      wrap,
+      { clipPath: "inset(0% 0% 100% 0%)" },
+      { clipPath: "inset(0% 0% 0% 0%)", duration: 1.2, ease: "expo.inOut" },
+    );
+  if (img.complete) play();
+  else img.decode().then(play, play);
 }
 
 export default function Hero() {
-  const root = useRef(null)
+  const root = useRef(null);
 
   useGSAP(
     () => {
       // Reduced motion: no split, no animation; the CSS never hides the text.
-      gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
-        // The last of the 12 headline words starts at ~0.8s; the tagline picks up there.
-        revealWords('.hero__title', { delay: 0.15, stagger: 0.06 })
-        revealWords('.hero__tagline', { delay: 0.8, stagger: 0.035 })
-      })
+      gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
+        // The last of the 7 headline words starts at ~0.5s; the tagline and
+        // button pick up there.
+        revealImage(root.current.querySelector(".hero__image"));
+        revealWords(".hero__title", { delay: 0.15, stagger: 0.06 });
+        revealWords(".hero__tagline", { delay: 0.55, stagger: 0.035 });
+        gsap.from(".hero__cta", {
+          autoAlpha: 0,
+          y: 16,
+          duration: 0.9,
+          ease: "expo.out",
+          delay: 0.65,
+        });
+      });
     },
     { scope: root },
-  )
+  );
 
   return (
-    <section ref={root} className="hero frame">
+    <section id="home" ref={root} className="hero">
       <h1 className="hero__title">
-        A premium salon rooted in craft, creativity and community without sacrificing care.
+        Premium hair salon in Victoria Island, Lagos.
       </h1>
-      <Reveal className="hero__image">
+      {/* Wiped in top to bottom by revealImage() rather than faded, so the
+          page's largest paint is never transparent. */}
+      <div className="hero__image">
         <img
           src="/images/hero.webp"
           alt="A hand running a Ten Eleven branded comb through long dark hair"
@@ -59,10 +87,16 @@ export default function Hero() {
           height="916"
           fetchPriority="high"
         />
-      </Reveal>
-      <p className="hero__tagline">
-        Specialising in natural hair care, sew-ins, colouring, wigs, braids, locs and so much more.
-      </p>
+      </div>
+      <div className="hero__meta">
+        <p className="hero__tagline">
+          Specialised in natural hair care, sew-ins, colouring, wigs, braids,
+          locs and so much more.
+        </p>
+        <Button href={LINKS.book} variant="solid" icon className="hero__cta">
+          Book a service
+        </Button>
+      </div>
     </section>
-  )
+  );
 }

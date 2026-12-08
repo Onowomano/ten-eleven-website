@@ -1,65 +1,135 @@
 .footer {
-  overflow: hidden;
-}
-
-.footer__info {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: calc(64 * var(--u));
-  margin-top: calc(70.7 * var(--u));
-  font-size: calc(20 * var(--t));
+  gap: calc(50 * var(--u));
+  overflow: hidden;
+  padding: calc(100 * var(--u)) 0 calc(42 * var(--u));
+}
+
+/*
+  Info boxes. Every row has its own 1.5px border; neighbours overlap by one
+  border width so shared edges read as a single line.
+*/
+.footer__info {
+  width: calc(335 * var(--u));
+  font-size: calc(16 * var(--t));
   line-height: calc(24 * var(--t));
   letter-spacing: -0.02em;
-  text-align: center;
 }
 
-.footer__col {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: calc(13 * var(--u));
+.footer address {
   font-style: normal;
 }
 
-/* The oversized wordmark bleeds off the bottom (and, on mobile, the sides). */
-.footer__wordmark {
-  height: calc(154.9 * var(--u));
-  margin-top: calc(185.1 * var(--u));
+.footer__group + .footer__group,
+.footer__row + .footer__row {
+  margin-top: -1.5px;
 }
 
-.footer__wordmark img {
+/* Mobile: label above value. */
+.footer__row {
+  display: flex;
+  flex-direction: column;
+  gap: calc(6 * var(--u));
+  padding: calc(16 * var(--u));
+  border: 1.5px solid var(--ivory);
+}
+
+.footer__label {
+  color: var(--gold);
+}
+
+/* Contact links cover their whole box: the ::after stretches over the row,
+   so a tap anywhere in it follows the link (and hovering it draws the
+   underline). The focus ring moves to the box to match. */
+.footer__group--contact .footer__row {
+  position: relative;
+}
+
+.footer__link::after {
+  content: '';
   position: absolute;
-  top: 0;
-  left: 50%;
-  width: calc(895.1 * var(--u));
+  inset: 0;
+}
+
+.footer__link:focus-visible {
+  outline: none;
+}
+
+.footer__link:focus-visible::after {
+  outline: 2px solid var(--gold);
+  outline-offset: -6px;
+}
+
+.footer__value {
+  display: flex;
+  flex-direction: column;
+  gap: calc(12 * var(--u));
+}
+
+/* The oversized wordmark bleeds off the sides. */
+.footer__wordmark img {
+  width: calc(380.4 * var(--u));
   max-width: none;
   height: auto;
-  translate: calc(-50% + 113.1 * var(--u)) 0;
+}
+
+.footer__copyright {
+  font-size: calc(14 * var(--t));
+  line-height: calc(16 * var(--t));
+  letter-spacing: -0.02em;
 }
 
 @media (min-width: 900px) {
+  .footer {
+    gap: calc(100 * var(--u));
+  }
+
+  /* Desktop: two 600px columns; the contact box steps down 72px. */
   .footer__info {
-    flex-direction: row;
+    display: flex;
     align-items: flex-start;
-    justify-content: center;
-    gap: calc(118 * var(--u));
-    margin-top: calc(95.25 * var(--u));
-    font-size: max(14px, calc(20 * var(--u)));
-    line-height: max(17px, calc(24 * var(--u)));
+    width: calc(1200 * var(--u));
+    font-size: calc(20 * var(--u));
+    line-height: calc(24 * var(--u));
   }
 
-  .footer__col {
-    width: calc(382.4 * var(--u));
+  .footer__group {
+    flex: 1;
   }
 
-  .footer__wordmark {
-    height: calc(257 * var(--u));
-    margin-top: calc(48 * var(--u));
+  .footer__group + .footer__group {
+    margin: calc(72 * var(--u)) 0 0 -1.5px;
+  }
+
+  /* Label left, value right-aligned. */
+  .footer__row {
+    flex-direction: row;
+    gap: calc(40 * var(--u));
+    padding: calc(24 * var(--u));
+  }
+
+  .footer__group--contact .footer__row {
+    gap: calc(10 * var(--u));
+  }
+
+  .footer__label,
+  .footer__value {
+    flex: 1;
+  }
+
+  .footer__value {
+    align-items: flex-end;
+    text-align: right;
   }
 
   .footer__wordmark img {
     width: calc(1486.1 * var(--u));
-    translate: -50% 0;
+  }
+
+  .footer__copyright {
+    font-size: calc(16 * var(--u));
+    line-height: calc(18 * var(--u));
   }
 }

@@ -1,0 +1,1592 @@
+{
+  "schema_version": 1,
+  "source_url": "https://book.withsplice.com/tenelevensalon/teneleven-salon",
+  "captured_on": "2026-12-08",
+  "salon": {
+    "name": "TenEleven Salon",
+    "type": "Full Beauty Salon (hair)",
+    "location": "Eko Court Drive, Lagos, Nigeria",
+    "booking_url": "https://book.withsplice.com/tenelevensalon/teneleven-salon",
+    "booking_platform": "Splice (book.withsplice.com)",
+    "about": "A premium salon rooted in craft, creativity and community without sacrificing care. Specialising in natural hair care, sew-ins, colouring, wigs, braids, locs and so much more. Ask us about our personalised hair plans to reach your goals.",
+    "opening_hours": {
+      "monday": null,
+      "tuesday": "10:00-17:00",
+      "wednesday": "10:00-17:00",
+      "thursday": "10:00-17:00",
+      "friday": "10:00-17:00",
+      "saturday": "10:00-17:00",
+      "sunday": "14:00-17:00"
+    },
+    "booking_confirmation": "Instant",
+    "currency": "NGN"
+  },
+  "summary": {
+    "category_count": 16,
+    "service_count": 158,
+    "price_min_ngn": 5000,
+    "price_max_ngn": 170000
+  },
+  "data_notes": [
+    "Braids, Weave & Sew-Ins: prices do not include extensions (salon's own note).",
+    "Prices marked 'from' (price_type = starting_from) are minimums; the final price depends on the client's hair.",
+    "'Bundles/Weave Laundry and Styling' lists a 9-minute duration, but the description says to allow 5 working days. The 9 minutes is probably a listing error.",
+    "'Full Colour: Up to 14 Inches, Up to Level 7' appears twice in Extensions And Wigs Coloring & Highlights, once at ₦130,000 and once at ₦110,000. Confirm with the salon which is current.",
+    "'Relaxer Retouch With Affirm (2 Applications…)' has a description that mentions ORS Olive Oil kits. It was probably copied from the ORS listing.",
+    "Near-duplicates in Braids, Weave & Sew-Ins: 'Single Braids With Knots (Medium)' / 'Medium Single Braids (With Knots)' (both ₦55,000), and 'Single Braids (With Knots)Small' / 'Small Single Braids (With Knots)' (both ₦75,000).",
+    "Near-duplicates in Natural Hair Styling: 'Bantu Knots (with Client's Hair)' / 'Bantu Knot (without extension)' (both ₦15,000).",
+    "Service names, descriptions and typos are kept exactly as the salon lists them, including a few descriptions that are cut off mid-word on the site."
+  ],
+  "categories": [
+    {
+      "id": "add-ons-customisations",
+      "name": "Add-Ons & Customisations",
+      "note": null,
+      "service_count": 5,
+      "services": [
+        {
+          "id": "add-ons-customisations/wig-deconstruction",
+          "name": "Wig Deconstruction",
+          "description": "We carefully take apart your factory-made wig, preserving the hair and lace so they can be customised or rebuilt into a new unit",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "add-ons-customisations/elastic-band-installation",
+          "name": "Elastic Band Installation",
+          "description": "We sew an adjustable elastic band into your wig for a secure, comfortable fit, with or without glue.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 5000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "add-ons-customisations/closure-customisation",
+          "name": "Closure Customisation",
+          "description": "We bleach the knots, pluck the hairline and tint the lace to match your skin, for a natural, seamless finish",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "add-ons-customisations/lace-ventilation",
+          "name": "Lace Ventilation",
+          "description": "We hand-tie individual strands into the lace to create a realistic, natural-looking hairline.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "starting_from"
+        },
+        {
+          "id": "add-ons-customisations/closure-replacement",
+          "name": "Closure Replacement",
+          "description": "We swap out a worn closure for a new one, giving your wig a fresh, flawless finish",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "braids-weave-sew-ins",
+      "name": "Braids, Weave & Sew-Ins",
+      "note": "Prices do not include extensions.",
+      "service_count": 47,
+      "services": [
+        {
+          "id": "braids-weave-sew-ins/goddess-braids-medium",
+          "name": "Goddess Braids (Medium)",
+          "description": "Medium-sized braids finished with soft, flowing curls left loose throughout for a boho, effortless look.",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 75000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/boho-braids-short",
+          "name": "Boho Braids (Short)",
+          "description": "Short knotless braids with loose curls woven throughout for a soft, textured, lived-in look.",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/dutch-milk-braids-clients-extension",
+          "name": "Dutch/Milk Braids (Clients Extension)",
+          "description": "Classic Dutch or milkmaid braids styled using extensions you bring in.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/didi-with-extensions-braids-big",
+          "name": "Didi with Extensions & Braids (Big)",
+          "description": "Big didi cornrows with extensions at the front, finished with single braids at the back for a sleek yet full look",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/didi-with-extensions-braids-medium",
+          "name": "Didi with Extensions & Braids (Medium)",
+          "description": "Medium didi cornrows with extensions at the front, finished with single braids at the back for a polished yet full look",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/kinky-twist-medium",
+          "name": "Kinky Twist (Medium)",
+          "description": "Meduim twists using textured kinky hair for a neat, full, natural-looking finish.",
+          "duration_minutes": 270,
+          "duration_display": "4hr 30min",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/single-braids-with-knots-medium",
+          "name": "Single Braids With Knots (Medium)",
+          "description": "Medium box braids started with a traditional knot at the root for a defined, long-lasting hold",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/miracle-knot-crochet-braids-medium",
+          "name": "Miracle Knot Crochet Braids (Medium)",
+          "description": "Your natural hair is braided into medium base braids, then lightweight curly hair is crocheted in with flat, near-invisible knots for a soft boho look with less tension",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/lugo-human-hair-braids-medium-regular-length",
+          "name": "Lugo/Human Hair Braids (Medium, Regular Length)",
+          "description": "Medium braids made with human hair extensions at regular bra strap length, for a soft, natural finish with real movement.",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/didi-with-extensions-braids-small",
+          "name": "Didi with Extensions & Braids (Small)",
+          "description": "Small didi cornrows with extensions at the front, finished with single braids at the back for a sleek yet full look.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/single-braids-with-knots-small",
+          "name": "Single Braids (With Knots)Small",
+          "description": "Small box braids started with a traditional knot at the root for a neat, long-lasting hold.",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 75000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/french-curl-braids-small",
+          "name": "French Curl Braids (Small)",
+          "description": "Small braids that start sleek at the root and open into soft, bouncy curls towards the ends, for a lightweight, voluminous look that blends braids and curls",
+          "duration_minutes": 390,
+          "duration_display": "6hr 30min",
+          "price_ngn": 75000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/knotless-braids-medium",
+          "name": "Knotless Braids (Medium)",
+          "description": "Medium braids that start with your natural hair at the root, with extensions fed in gradually, so there’s no knot. You get a flat, natural-looking finish that’s light and comfortable to wear.",
+          "duration_minutes": 270,
+          "duration_display": "4hr 30min",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/big-single-braids-with-knots",
+          "name": "Big Single Braids (With Knots)",
+          "description": "Big box braids started with a traditional knot at the root for a bold, long-lasting hold.",
+          "duration_minutes": 210,
+          "duration_display": "3hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/didi-braiding",
+          "name": "Didi Braiding",
+          "description": "Didi-style cornrows braided close to the scalp with extensions, for clean, neat lines and a sleek, full finish.",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/crochet-braids-individuals",
+          "name": "Crochet Braids (Individuals)",
+          "description": "Crochet hair looped into individual braids instead of cornrows, giving you free-moving braids that can be parted and styled any way you like.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/feed-in-braids-with-crochet",
+          "name": "Feed-in Braids with Crochet",
+          "description": "Feed-in cornrows at the front, with crochet hair installed at the back, usually curly or wavy, for a half-braided, half-loose look with added volume",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/knotless-braids-small",
+          "name": "Knotless Braids (Small)",
+          "description": "Small braids that start with your natural hair at the root and have extensions fed in gradually, so there’s no knot. They give a flat, natural-looking finish that’s light and comfortable to wear.",
+          "duration_minutes": 420,
+          "duration_display": "7hrs",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/ponytail-natural-hair",
+          "name": "Ponytail (Natural Hair)",
+          "description": null,
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/trim-wigs",
+          "name": "Trim (Wigs)",
+          "description": "A quick trim to tidy and refresh the ends of your wig, with finishing cuts to keep its shape looking sharp.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/stitch-cornrows-without-extensions",
+          "name": "Stitch Cornrows (without extensions)",
+          "description": "Sleek cornrows with crisp, stitch-like lines, braided using only your natural hair.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/dutch-milk-maid-braids",
+          "name": "Dutch/Milk Maid Braids",
+          "description": "Classic Dutch braids or a milkmaid crown braid, styled for a polished, timeless look.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/dutch-milk-maid-braids-with-crotchet",
+          "name": "Dutch/Milk Maid Braids with Crotchet",
+          "description": "Milkmaid braids enhanced with crochet hair for added volume.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/french-curl-braids-medium",
+          "name": "French Curl Braids (Medium)",
+          "description": "Medium braids that start sleek at the root and open into soft, bouncy curls towards the ends, for a lightweight, voluminous look that blends braids and curls",
+          "duration_minutes": 270,
+          "duration_display": "4hr 30min",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/jumbo-knotless-braids",
+          "name": "Jumbo Knotless Braids",
+          "description": "Oversized braids that start with your natural hair at the root, with extensions fed in gradually for a bold, flat, seamless finish.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/small-single-braids-with-knots",
+          "name": "Small Single Braids (With Knots)",
+          "description": null,
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 75000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/medium-single-braids-with-knots",
+          "name": "Medium Single Braids (With Knots)",
+          "description": "Medium box braids started with a traditional knot at the root for a defined, long-lasting hold.",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/stitch-braids",
+          "name": "Stitch Braids",
+          "description": "Clean, defined stitch-pattern cornrows.",
+          "duration_minutes": 210,
+          "duration_display": "3hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/feed-in-braids",
+          "name": "Feed-in Braids",
+          "description": "Cornrows with extensions added gradually as we braid, for a natural-looking start and a smooth, full finish.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 35000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/kinky-twist-big",
+          "name": "Kinky Twist (Big)",
+          "description": "Big twists using textured kinky hair for a bold, full, natural-looking finish.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/kinky-twist-small",
+          "name": "Kinky Twist (Small)",
+          "description": "Small twists using textured kinky hair for a neat, full, natural-looking finish.",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/ghana-weaving-with-braids-small",
+          "name": "Ghana Weaving with Braids (Small)",
+          "description": "Small Ghana weaving cornrows with extensions at the front, finished with single braids at the back for a sleek yet full look",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/ghana-weaving-with-braids-medium",
+          "name": "Ghana Weaving with Braids (Medium)",
+          "description": "Medium Ghana weaving cornrows with extensions at the front, finished with single braids at the back for a polished yet full loo",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/ghana-weaving-with-braids-big",
+          "name": "Ghana Weaving with Braids (Big)",
+          "description": "Big Ghana weaving cornrows with extensions at the front, finished with single braids at the back for a bold yet full look.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/crochet-cornrows",
+          "name": "Crochet (cornrows)",
+          "description": "Your natural hair is braided into neat cornrows, then crochet extensions are looped in for a full, versatile style with a quicker install.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/single-twist-braids-medium",
+          "name": "Single Twist Braids (Medium)",
+          "description": null,
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/jumbo-twists-natural-hair",
+          "name": "Jumbo Twists(Natural Hair)",
+          "description": "Oversized two-strand twists created using only your natural hair, for a bold, lightweight style.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 15000,
+          "price_type": "starting_from"
+        },
+        {
+          "id": "braids-weave-sew-ins/patewo-mohawk-feed-in-cornrows-with-centre-style",
+          "name": "Patewo/Mohawk Feed-In Cornrows with Centre Style",
+          "description": "Feed-in cornrows braided up from both sides to meet in the centre, finished with your choice of centre style, from a sculpted bun or chunky twists to a large milkmaid braid or loose braids.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/goddess-braids-small",
+          "name": "Goddess Braids (Small)",
+          "description": "Small braids with soft, flowing curls left loose throughout for an effortless boho look",
+          "duration_minutes": 420,
+          "duration_display": "7hrs",
+          "price_ngn": 85000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/single-twist-braids-jumbo",
+          "name": "Single Twist Braids (Jumbo)",
+          "description": null,
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/milk-braids-with-sew-in",
+          "name": "Milk Braids with Sew-in",
+          "description": "Milkmaid braids at the front, with a sew-in installed at the back for a half-braided, half-loose look with added length and volume.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/feed-in-braids-half-sew-in-medium-size",
+          "name": "Feed-in Braids + Half Sew-in (Medium Size)",
+          "description": "Medium feed-in cornrows at the front, with a sew-in installed at the back for a half-braided, half-loose look with added length and volume",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/milkbraid-with-ponytail",
+          "name": "Milkbraid With Ponytail",
+          "description": "A milkmaid braid at the front, with the rest of your hair slicked back with gel into a sleek ponytail for a polished, elevated look",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/half-goddess-half-sew-in-small",
+          "name": "Half Goddess + Half Sew-in (Small)",
+          "description": "Small goddess braids with soft, flowing curls at the front, with a sew-in installed at the back for added length and volume",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 85000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/boho-braids-long",
+          "name": "Boho Braids (Long)",
+          "description": "Long knotless braids with loose curls woven throughout for a soft, textured, lived-in look. Price does not include extensions",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 85000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/feed-in-braids-half-sew-in-small",
+          "name": "Feed-in Braids + Half Sew-in (Small)",
+          "description": "Small feed-in cornrows at the front, with a sew-in installed at the back for a half-braided, half-loose look with added length and volume.",
+          "duration_minutes": 300,
+          "duration_display": "5hrs",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "braids-weave-sew-ins/ponytail-natural-hair-half-up-half-down",
+          "name": "Ponytail Natural Hair (Half-Up, Half-Down)",
+          "description": "Your hair slicked back into a sleek, polished ponytail, with extensions added for length and volume if you'd like. Price does not include extensions",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 60000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "children-services-5-to-12-years-old",
+      "name": "Children Services (5 To 12 Years Old)",
+      "note": null,
+      "service_count": 4,
+      "services": [
+        {
+          "id": "children-services-5-to-12-years-old/kids-wash-condition-and-dry",
+          "name": "Kids' Wash, Condition and Dry",
+          "description": "A gentle wash and conditioning treatment for little ones, finished with a careful blow-dry, leaving hair clean, soft and easy to style",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "children-services-5-to-12-years-old/school-plaits",
+          "name": "School Plaits",
+          "description": "Neat cornrows for little ones, in weaving or didi style, using only their natural hair with no extensions added. Comfortable to wear and made to last the school week.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "children-services-5-to-12-years-old/kids-wash-deep-condition-and-dry",
+          "name": "Kids' Wash, Deep Condition and Dry",
+          "description": "A gentle wash and nourishing deep conditioning treatment for little ones, finished with a careful blow-dry, leaving hair soft, moisturised and easy to style",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "children-services-5-to-12-years-old/take-down-school-plaits",
+          "name": "Take-Down: School Plaits",
+          "description": "We gently undo your child's school plaits and detangle their hair, leaving it ready for a wash or a fresh style.",
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 6000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "cuts-layering-and-finishing",
+      "name": "Cuts, Layering And Finishing",
+      "note": null,
+      "service_count": 8,
+      "services": [
+        {
+          "id": "cuts-layering-and-finishing/face-framing-styling",
+          "name": "Face Framing + Styling",
+          "description": "Soft layers cut around the face to frame your features and add shape, movement and dimension to your style",
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 30000,
+          "price_type": "starting_from"
+        },
+        {
+          "id": "cuts-layering-and-finishing/layered-bob-cut",
+          "name": "Layered Bob Cut",
+          "description": "Add a bob cut with soft layers to your style for extra shape, volume and movement, perfect for that 90s blowout look",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 35000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "cuts-layering-and-finishing/layers-layering-styling-level-1",
+          "name": "Layers/Layering + Styling (Level 1)",
+          "description": "Choose your level of layering for added shape and movement Level 1: layers around the perimeter only",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "cuts-layering-and-finishing/layers-layering-styling-level-2",
+          "name": "Layers/Layering + Styling(Level 2)",
+          "description": "Choose your level of layering for added shape and movement. Perimeter layers plus face-framing",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "cuts-layering-and-finishing/fringe-cut",
+          "name": "Fringe Cut",
+          "description": "A fringe cut into your style for a fresh, face-framing look, from soft and wispy to bold and blunt.",
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "cuts-layering-and-finishing/bob-cut",
+          "name": "Bob Cut",
+          "description": "A classic bob cut into your style for a sharp, polished look, from sleek and blunt to soft and rounded.",
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "cuts-layering-and-finishing/layers-layering-styling-level-3",
+          "name": "Layers/Layering + Styling (Level 3)",
+          "description": "Choose your level of layering for added shape and movement Level 3: layers cut throughout the hair for maximum movement.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 50000,
+          "price_type": "starting_from"
+        },
+        {
+          "id": "cuts-layering-and-finishing/butterfly-cut",
+          "name": "Butterfly Cut",
+          "description": "Short, face-framing layers blended into longer lengths for bouncy volume and soft movement, without losing length",
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 35000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "extensions-and-wigs-coloring-highlights",
+      "name": "Extensions And Wigs Coloring & Highlights",
+      "note": null,
+      "service_count": 7,
+      "services": [
+        {
+          "id": "extensions-and-wigs-coloring-highlights/full-color-16-22-inches-up-to-level-7",
+          "name": "Full Color 16–22 Inches, Up to Level 7",
+          "description": "All-over colour for wigs and extensions 16 to 22 inches long, in shades up to level 7, from rich darks to medium blondes.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 150000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "extensions-and-wigs-coloring-highlights/full-colour-up-to-14-inches-up-to-level-7",
+          "name": "Full Colour: Up to 14 Inches, Up to Level 7",
+          "description": "All-over colour for wigs and extensions up to 14 inches long, in shades up to level 7, from rich darks to medium blondes.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 130000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "extensions-and-wigs-coloring-highlights/full-colour-16-22-inches-level-8-and-above",
+          "name": "Full Colour: 16–22 Inches, Level 8 and Above",
+          "description": "All-over colour for wigs and extensions 16 to 22 inches long, lifted to level 8 or lighter for bright blondes and bold, light shades.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 170000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "extensions-and-wigs-coloring-highlights/highlights-up-to-level-7",
+          "name": "Highlights (Up to Level 7)",
+          "description": "Lighter strands in shades up to level 7, from rich darks to medium blondes, woven through your colour for soft dimension, warmth and movement.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 85000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "extensions-and-wigs-coloring-highlights/highlights-brown-base-up-to-level-7",
+          "name": "Highlights + Brown Base (Up to level 7)",
+          "description": "Highlights in shades up to level 7, from rich darks to medium blondes, blended over a rich brown base for a warm, dimensional finish.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 110000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "extensions-and-wigs-coloring-highlights/full-colour-up-to-14-inches-up-to-level-7-110000",
+          "name": "Full Colour: Up to 14 Inches, Up to Level 7",
+          "description": "All-over colour for wigs and extensions up to 14 inches long, in shades up to level 7, from rich darks to medium blondes.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 110000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "extensions-and-wigs-coloring-highlights/balayage",
+          "name": "Balayage",
+          "description": "Colour hand-painted onto the hair for a soft, sun-kissed effect that blends naturally from root to tip.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 130000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "laundry-prep-styling",
+      "name": "Laundry, Prep & Styling",
+      "note": null,
+      "service_count": 3,
+      "services": [
+        {
+          "id": "laundry-prep-styling/bundles-weave-laundry-express-service",
+          "name": "Bundles/Weave Laundry (Express Service)",
+          "description": "Our priority service: we gently wash, condition and dry your bundles or weave to restore softness, shine and bounce, ready within 24 hours.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 50000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "laundry-prep-styling/bundles-weave-laundry-and-styling",
+          "name": "Bundles/Weave Laundry and Styling",
+          "description": "We gently wash, condition and dry your bundles or weave, restoring softness, shine and bounce so they’re ready to wear again. Please allow 5 working days.",
+          "duration_minutes": 9,
+          "duration_display": "9min",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "laundry-prep-styling/styling-only-for-wigs",
+          "name": "Styling Only (for Wigs)",
+          "description": "Your wig styled to your liking, whether that’s sleek and straight, soft curls or bouncy volume, ready to wear.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "locs-care",
+      "name": "Locs Care",
+      "note": null,
+      "service_count": 3,
+      "services": [
+        {
+          "id": "locs-care/locs-partial-retie",
+          "name": "Locs Partial Retie",
+          "description": "A retie around the perimeter only (front, back and sides) to tighten new growth where it shows most, keeping your locs looking neat between full maintenance.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "locs-care/locs-full-retie",
+          "name": "Locs Full Retie",
+          "description": "A full-head retie to tighten new growth at the roots, keeping your locs neat, secure and well-maintained.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "locs-care/locs-wash-rinse-out-condition-450-locs",
+          "name": "Locs Wash + Rinse-out Condition (450 Locs)",
+          "description": "A thorough cleanse and rinse-out conditioning treatment for up to 450 locs, leaving them fresh, soft and moisturised.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "maintenance-quick-services",
+      "name": "Maintenance & Quick Services",
+      "note": null,
+      "service_count": 4,
+      "services": [
+        {
+          "id": "maintenance-quick-services/restyling-updos",
+          "name": "Restyling / Updos",
+          "description": "A fresh new look for your existing hair, wig or install, from sleek updos to elegant styles for special occasions.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "maintenance-quick-services/wash-and-rinse-out-conditioning",
+          "name": "Wash and Rinse-out Conditioning",
+          "description": "A thorough cleanse followed by a rinse-out conditioner, leaving your hair fresh, soft and easy to manage.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "maintenance-quick-services/cornrows-plaits-10",
+          "name": "Cornrows/Plaits (10)",
+          "description": null,
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "maintenance-quick-services/professional-hair-trim-natural-hair-only",
+          "name": "Professional Hair Trim (Natural Hair Only)",
+          "description": "A precise trim to remove split and damaged ends, keeping your natural hair healthy, neat and growing strong.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 5000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "natural-hair-and-scalp-treatments",
+      "name": "Natural Hair And Scalp Treatments",
+      "note": null,
+      "service_count": 18,
+      "services": [
+        {
+          "id": "natural-hair-and-scalp-treatments/tea-herbal-rinse",
+          "name": "Tea/Herbal Rinse",
+          "description": "A nourishing rinse made with tea and herbs that helps reduce shedding, strengthen strands and add natural shine.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/relaxer-retouch-with-affirm-1-application-1-tub-1-kit",
+          "name": "Relaxer Retouch With Affirm (1 Application/1 Tub/1 Kit)",
+          "description": "We relax your new growth using one Affirm kit, blending it smoothly with your previously relaxed hair while helping protect hair strength",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/relaxer-retouch-with-affirm-2-applications-2-tubs-2-kits",
+          "name": "Relaxer Retouch With Affirm (2 Applications/2 Tubs/2 Kits)",
+          "description": "We relax your new growth using two ORS Olive Oil kits, ideal for thicker hair or more regrowth, blending it smoothly with your previously relaxed hair using a nourishing, olive oil-enriched formula.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/virgin-natural-hair-relaxer-client-s-own-relaxer",
+          "name": "Virgin/Natural Hair Relaxer (Client's Own Relaxer)",
+          "description": "A first-time relaxer for natural hair that's never been chemically treated, using the relaxer you bring in, applied with care to smooth and straighten while protecting your hair and scalp.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 35000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/hot-oil-treatment",
+          "name": "Hot Oil Treatment",
+          "description": "Warm, nourishing oils massaged into your scalp and hair to deeply moisturise, soothe dryness and restore softness and shine.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/post-chemical-treatment",
+          "name": "Post Chemical Treatment",
+          "description": "A restorative treatment for hair that's been relaxed, coloured or bleached, helping to rebuild strength, lock in moisture and reduce breakage.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/virgin-natural-hair-relaxer-affirm",
+          "name": "Virgin/Natural Hair Relaxer (Affirm)",
+          "description": null,
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/relaxer-retouch-with-ors-olive-oil-2-application-2-tub-2-kit",
+          "name": "Relaxer Retouch With ORS Olive Oil (2 Application/2 Tub/2 Kit)",
+          "description": "We relax your new growth using two ORS Olive Oil kits, ideal for thicker hair or more regrowth, blending it smoothly with your previously relaxed hair using a nourishing, olive oil-enriched formula.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 65000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/moisture-treatment-wash-and-deep-condition-with-complimentary-cornrows",
+          "name": "Moisture Treatment, Wash and Deep Condition with Complimentary Cornrows",
+          "description": "A thorough cleanse and nourishing deep conditioning treatment, finished with eight complimentary cornrows for a neat, protective style.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/deep-conditioning-moisture",
+          "name": "Deep Conditioning (Moisture)",
+          "description": "A hydrating deep conditioning treatment that restores moisture to dry hair, leaving it soft, supple and easier to manage.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 40000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/scalp-detox",
+          "name": "Scalp Detox",
+          "description": "A deep-cleansing treatment that clears buildup and excess oil, finished with a soothing massage to leave your scalp refreshed, balanced and ready for healthy growth.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 37500,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/ayurvedic-scalp-mix",
+          "name": "Ayurvedic Scalp Mix",
+          "description": "A herbal blend inspired by Ayurvedic tradition, massaged into the scalp to soothe dryness and itchiness, strengthen roots and support healthy-looking growth.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 32500,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/relaxer-retouch-with-ors-olive-oil-1-application-1-tub-1-kit",
+          "name": "Relaxer Retouch With ORS Olive Oil (1 Application/1 Tub/1 Kit)",
+          "description": "We relax your new growth using one ORS Olive Oil kit, blending it smoothly with your previously relaxed hair using a nourishing, olive oil-enriched formula.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 50000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/virgin-natural-hair-relaxer-ors-olive-oil",
+          "name": "Virgin/Natural Hair Relaxer (ORS Olive Oil)",
+          "description": "A first-time relaxer for natural hair that's never been chemically treated, using ORS Olive Oil's nourishing formula to smooth and straighten.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 70000,
+          "price_type": "starting_from"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/relaxer-retouch-with-client-s-own-relaxer",
+          "name": "Relaxer Retouch With Client's Own Relaxer",
+          "description": "We relax your new growth using the relaxer you bring in, blending it smoothly with your previously relaxed hair while protecting your hair and scalp.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/texlaxing-with-ors",
+          "name": "Texlaxing With ORS",
+          "description": "A softer alternative to a full relax, using ORS to loosen your natural curl pattern rather than straighten it fully, leaving hair more manageable while keeping some texture and volume.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 32000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/texlaxing-with-affirm",
+          "name": "Texlaxing With Affirm",
+          "description": "A softer alternative to a full relax, using Affirm to loosen your natural curl pattern rather than straighten it fully, leaving hair more manageable while keeping some texture and volume.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 42000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-and-scalp-treatments/texturising-client-s-own-product",
+          "name": "Texturising (Client's Own Product)",
+          "description": "A mild chemical treatment using the product you bring in, gently loosening your curl pattern into soft, defined waves or curls that are easier to style.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 35000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "natural-hair-detangling",
+      "name": "Natural Hair Detangling",
+      "note": null,
+      "service_count": 3,
+      "services": [
+        {
+          "id": "natural-hair-detangling/natural-hair-detangling-extra-tangled",
+          "name": "Natural Hair Detangling (Extra-Tangled)",
+          "description": "Careful, intensive detangling for heavily knotted or matted natural hair, gently working through tangles to minimise breakage and leave hair smooth and manageable.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-detangling/natural-hair-detangling-standard",
+          "name": "Natural Hair Detangling (Standard)",
+          "description": "Gentle detangling for natural hair with everyday knots and tangles, leaving it smooth, manageable and ready to style.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 5000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-detangling/natural-hair-detangling-tangled",
+          "name": "Natural Hair Detangling (Tangled)",
+          "description": "Extra care for natural hair with stubborn knots and tangles, gently loosening them to reduce breakage and leave hair smooth and manageabl",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "natural-hair-dye",
+      "name": "Natural Hair Dye",
+      "note": null,
+      "service_count": 3,
+      "services": [
+        {
+          "id": "natural-hair-dye/two-step-colour-colour-conditioning-treatment",
+          "name": "Two-Step Colour + Colour Conditioning Treatment",
+          "description": "Your hair is lightened with bleach and then coloured to your chosen shade, finished with a conditioning treatment to protect and nourish colour-treated hair",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 130000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-dye/single-step-colour-colour-conditioning-treatment",
+          "name": "Single-Step Colour + Colour Conditioning Treatment",
+          "description": "Your hair is coloured to your chosen shade without bleaching, finished with a conditioning treatment to protect and nourish colour-treated hair.",
+          "duration_minutes": 240,
+          "duration_display": "4hrs",
+          "price_ngn": 70000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-dye/two-step-regrowth-colour-colour-conditioning-treatment",
+          "name": "Two-Step Regrowth Colour + Colour Conditioning Treatment",
+          "description": "Your regrowth is bleached and then coloured to blend seamlessly with your existing shade, finished with a conditioning treatment to protect and nourish colour-treated hair.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 86500,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "natural-hair-styling-protective-styles",
+      "name": "Natural Hair Styling & Protective Styles",
+      "note": null,
+      "service_count": 14,
+      "services": [
+        {
+          "id": "natural-hair-styling-protective-styles/bantu-knots-with-client-s-hair",
+          "name": "Bantu Knots (with Client's Hair)",
+          "description": "Sculpted knots coiled using your natural hair for a neat, defined style.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/blow-out-natural-hair-only",
+          "name": "Blow-Out (Natural Hair Only)",
+          "description": "Stretch your natural hair with a smooth, voluminous blowout.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 17000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/blow-out-and-flat-iron-natural-hair-only",
+          "name": "Blow-Out and Flat Iron (Natural Hair Only)",
+          "description": "Your natural hair blow-dried, then flat-ironed straight for a sleek, glossy finish with lots of movement.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/chunky-natural-hair-twists-natural-hair-only",
+          "name": "Chunky Natural Hair Twists (Natural Hair Only)",
+          "description": "Large, defined twists using only your natural hair.",
+          "duration_minutes": 85,
+          "duration_display": "1hr 25min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/cornrows-small",
+          "name": "Cornrows (Small)",
+          "description": "Small, neat cornrows styled using your natural hair.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/cornrows-with-natural-hair-standard",
+          "name": "Cornrows with Natural Hair (Standard)",
+          "description": "Ten classic cornrows in didi or weaving style, braided neatly using only your natural hair with no extensions added, for a clean, simple and protective style.",
+          "duration_minutes": 45,
+          "duration_display": "45min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/bantu-knot-with-extension",
+          "name": "Bantu Knot (with extension)",
+          "description": "Sculpted knots coiled with added extensions for extra fullness, length and definition.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/bantu-knot-without-extension",
+          "name": "Bantu Knot (without extension)",
+          "description": null,
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/wash-and-go-blow-out",
+          "name": "Wash-and-Go/ Blow-Out",
+          "description": "Your natural curls washed, conditioned and styled as a wash-and-go and blow-out, for soft, defined curls with lasting shape.",
+          "duration_minutes": 210,
+          "duration_display": "3hr 30min",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/small-natural-hair-twists-natural-hair-only",
+          "name": "Small Natural Hair Twists (Natural Hair Only)",
+          "description": "Small, defined two-strand twists created using only your natural hair, with no extensions added, for a neat, lightweight style.",
+          "duration_minutes": 145,
+          "duration_display": "2hr 25min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/medium-natural-hair-twists-natural-hair-only",
+          "name": "Medium Natural Hair Twists (Natural Hair Only)",
+          "description": "Medium, defined two-strand twists created using only your natural hair, with no extensions added, for a neat, lightweight style.",
+          "duration_minutes": 105,
+          "duration_display": "1hr 45min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/small-natural-hair-box-braids-natural-hair-only",
+          "name": "Small Natural Hair Box Braids (Natural Hair Only)",
+          "description": "Small box braids created using only your natural hair, with no extensions added, for a neat, defined and lightweight style",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 22000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/chunky-medium-natural-hair-box-braids-natural-hair-only",
+          "name": "Chunky/Medium Natural Hair Box Braids (Natural Hair Only)",
+          "description": "Medium or chunky box braids created using only your natural hair, with no extensions added, for a neat, defined and lightweight style.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-styling-protective-styles/silk-press",
+          "name": "Silk Press",
+          "description": "Your natural hair is washed, conditioned and pressed straight for a smooth, silky finish with lots of shine and movement, all without chemicals.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 52500,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "natural-hair-take-downs",
+      "name": "Natural Hair Take-Downs",
+      "note": null,
+      "service_count": 3,
+      "services": [
+        {
+          "id": "natural-hair-take-downs/take-down-of-braids-detangling",
+          "name": "Take Down of Braids + Detangling",
+          "description": "We carefully take down your braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "natural-hair-take-downs/take-down-of-natural-hair-twist-micro",
+          "name": "Take Down of Natural Hair Twist (Micro)",
+          "description": "We patiently undo your micro twists and gently detangle your natural hair, keeping breakage to a minimum so it's ready for a wash or a fresh style.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 35000,
+          "price_type": "starting_from"
+        },
+        {
+          "id": "natural-hair-take-downs/take-down-of-natural-hair-box-braids-small",
+          "name": "Take Down of Natural Hair Box Braids (Small)",
+          "description": "We carefully undo your small box braids and gently detangle your natural hair, keeping breakage to a minimum so it's ready for a wash or a fresh style",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "take-down-services",
+      "name": "Take-Down Services",
+      "note": "Gentle cornrow takeout No tangling or knots in hair",
+      "service_count": 27,
+      "services": [
+        {
+          "id": "take-down-services/take-down-full-length-french-curl-braids",
+          "name": "Take-Down: Full Length French Curl Braids",
+          "description": "We carefully undo your full-length French curl braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-knotless-braids-medium",
+          "name": "Take-Down: Knotless Braids(Medium)",
+          "description": "We carefully undo your medium knotless braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-small-natural-hair-twists",
+          "name": "Take-Down: Small Natural Hair Twists",
+          "description": "We carefully undo your small twists and gently detangle your natural hair, keeping breakage to a minimum so it's ready for a wash or a fresh style.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-big-chunky-natural-hair-twists",
+          "name": "Take-Down: Big/Chunky Natural Hair Twists",
+          "description": "We carefully undo your big or chunky twists and gently detangle your natural hair, keeping breakage to a minimum so it's ready for a wash or a fresh style",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-medium-natural-hair-box-braids",
+          "name": "Take-Down: Medium Natural Hair Box Braids",
+          "description": "We carefully undo your medium box braids and gently detangle your natural hair, keeping breakage to a minimum so it's ready for a wash or a fresh style.",
+          "duration_minutes": 75,
+          "duration_display": "1hr 15min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-stitch-braids-with-ponytail",
+          "name": "Take-Down: Stitch Braids with Ponytail",
+          "description": "We carefully remove your ponytail and undo your stitch braids, then gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-milkbraids",
+          "name": "Take-Down: Milkbraids",
+          "description": "We carefully undo your milkmaid braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-frontal",
+          "name": "Take-Down: Frontal",
+          "description": "We gently lift your frontal, safely dissolving any adhesive and cleansing your hairline, then detangle your natural hair so it's ready for a wash or a fresh style.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-small-feed-in-braids",
+          "name": "Take-Down: Small Feed-in Braids",
+          "description": "We carefully undo your small feed-in braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-medium-natural-hair-twists",
+          "name": "Take-Down: Medium Natural Hair Twists",
+          "description": "We carefully undo your medium twists and gently detangle your natural hair, keeping breakage to a minimum so it's ready for a wash or a fresh style.",
+          "duration_minutes": 85,
+          "duration_display": "1hr 25min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-sew-in",
+          "name": "Take-Down: Sew-in",
+          "description": "We carefully unpick your sew-in and remove the braids underneath, then gently detangle your natural hair so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-cornrows-10-plaits",
+          "name": "Take-Down: Cornrows (10 plaits+)",
+          "description": "We carefully undo your cornrows and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 25,
+          "duration_display": "25min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-crochet-cornrows",
+          "name": "Take-Down: Crochet (cornrows)",
+          "description": "We carefully remove your crochet hair and undo the cornrows underneath, then gently detangle your natural hair so it's ready for a wash or a fresh style.",
+          "duration_minutes": 75,
+          "duration_display": "1hr 15min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-hybrid-sew-in-braids-sew-in",
+          "name": "Take-Down: Hybrid Sew-in (Braids + Sew-in)",
+          "description": "We carefully undo your braids, unpick the sew-in and remove the cornrows underneath, then gently detangle your natural hair so it's ready for a wash or a fresh style",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 20000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-small-knotless-braids",
+          "name": "Take-Down: Small Knotless Braids",
+          "description": "We carefully undo your small knotless braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 120,
+          "duration_display": "2hrs",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-extra-small-mini-braids",
+          "name": "Take-Down: Extra Small (Mini) Braids",
+          "description": "We patiently undo your mini braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 45000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-hand-sewn-wigs",
+          "name": "Take-Down: Hand Sewn Wigs",
+          "description": "We carefully unpick your hand-sewn wig, removing the wefts from the cap without damaging the hair, so your bundles can be reused or rebuilt into a fresh unit.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 5000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/takedown-ponytail-half-up-half-down",
+          "name": "TakeDown: Ponytail (Half up, Half down)",
+          "description": "We carefully remove your ponytail and unpick the sew-in at the back, then gently detangle your natural hair so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-of-cornrows-8-plaits",
+          "name": "Take Down of Cornrows (8 plaits)",
+          "description": null,
+          "duration_minutes": 20,
+          "duration_display": "20min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-ponytail",
+          "name": "Take-Down: Ponytail",
+          "description": "We carefully remove your ponytail extension and gently detangle your natural hair, removing buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-ghana-weaving",
+          "name": "Take-Down: Ghana Weaving",
+          "description": "We carefully undo your Ghana weaving and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 30,
+          "duration_display": "30min",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-ghana-weaving-with-braids",
+          "name": "Take-Down: Ghana Weaving with Braids",
+          "description": "We carefully undo your Ghana weaving cornrows and single braids, then gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-stitch-braids",
+          "name": "Take-Down: Stitch Braids",
+          "description": "We carefully undo your stitch braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-half-length-french-curl-braids",
+          "name": "Take-Down: Half-Length French Curl Braids",
+          "description": "We carefully undo your half-length French curl braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 75,
+          "duration_display": "1hr 15min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-full-length-goddess-braids",
+          "name": "Take-Down: Full-Length Goddess Braids",
+          "description": "We carefully undo your full-length goddess braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 30000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-half-length-goddess-braids",
+          "name": "Take-Down: Half-Length Goddess Braids",
+          "description": "We carefully undo your half-length goddess braids and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 15000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "take-down-services/take-down-tiny-cornrows",
+          "name": "Take-Down: Tiny Cornrows",
+          "description": "We patiently undo your tiny cornrows and gently detangle your natural hair, removing shed hair and buildup so it's ready for a wash or a fresh style.",
+          "duration_minutes": 60,
+          "duration_display": "1hr",
+          "price_ngn": 10000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "wig-construction-sew-ins",
+      "name": "Wig Construction & Sew-Ins",
+      "note": null,
+      "service_count": 7,
+      "services": [
+        {
+          "id": "wig-construction-sew-ins/flip-over-sew-in",
+          "name": "Flip-over Sew-in",
+          "description": "A sew-in where the bundles are flipped over at the parting to create a natural-looking part with minimal leave-out, giving you a full, seamless finish that protects your natural hair.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 60000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-construction-sew-ins/frontal-wig",
+          "name": "Frontal Wig",
+          "description": "A custom wig made with an ear-to-ear lace frontal for a natural hairline that can be parted and styled any way you like. Can be made for a glued or glueless install.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 100000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-construction-sew-ins/u-part-wig",
+          "name": "U-Part Wig",
+          "description": "A custom wig made with a U-shaped opening at the top, so a small section of your natural hair can be left out and blended in for a natural-looking finish.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 70000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-construction-sew-ins/v-part-wig",
+          "name": "V-Part Wig",
+          "description": "A custom wig made with a small V-shaped opening at the top, so just a little of your natural hair is left out and blended in, giving a seamless finish with minimal leave-out.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 70000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-construction-sew-ins/versatile-sew-in",
+          "name": "Versatile Sew-in",
+          "description": "Sew-in installation offering multiple styling and parting options.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 60000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-construction-sew-ins/closure-wig",
+          "name": "Closure Wig",
+          "description": "A custom wig made with a lace closure for a natural-looking parting, with no leave-out needed. Can be made for a glued or glueless install.",
+          "duration_minutes": 180,
+          "duration_display": "3hrs",
+          "price_ngn": 60000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-construction-sew-ins/traditional-sew-in",
+          "name": "Traditional Sew-in",
+          "description": "Your natural hair is braided into cornrows, then bundles are sewn on, with a small section of your hair left out and blended for a natural, full finish.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 60000,
+          "price_type": "fixed"
+        }
+      ]
+    },
+    {
+      "id": "wig-installations",
+      "name": "Wig Installations",
+      "note": null,
+      "service_count": 2,
+      "services": [
+        {
+          "id": "wig-installations/glueless-installation-wig-installation-only-for-glueless",
+          "name": "Glueless Installation/Wig Installation (only for glueless)",
+          "description": "Your wig securely installed without glue, using bands, combs or clips, and blended at the hairline for a natural, comfortable finish.",
+          "duration_minutes": 150,
+          "duration_display": "2hr 30min",
+          "price_ngn": 25000,
+          "price_type": "fixed"
+        },
+        {
+          "id": "wig-installations/wig-revamp-install",
+          "name": "Wig Revamp + Install",
+          "description": null,
+          "duration_minutes": 90,
+          "duration_display": "1hr 30min",
+          "price_ngn": 55000,
+          "price_type": "fixed"
+        }
+      ]
+    }
+  ]
+}

@@ -88,8 +88,10 @@ export default function BrandMenu({ position, onClose }) {
         onClose(true)
         break
       case 'Tab':
+        // Put focus back on the lockup without cancelling the key, so the
+        // browser's own Tab / Shift+Tab then moves on from there.
         onClose(true)
-        break
+        return
       default:
         return
     }

@@ -1,13 +1,27 @@
 /*
   All numbers are the desktop Figma group (1334 x 783) in --s units.
-  Mobile draws the same arrangement at 28% scale.
+  Mobile draws the same arrangement at 35.25% scale (470 x 276).
 */
 .combs {
-  --s: calc(0.28 * var(--u));
+  --s: calc(0.3525 * var(--u));
   position: relative;
   width: calc(1334.3 * var(--s));
   height: calc(783.2 * var(--s));
-  margin: calc(168 * var(--u)) auto 0;
+  /* Centered even when wider than the screen (mobile), so it bleeds off
+     both sides equally; auto margins would only overflow to the right. */
+  margin-inline: calc((100% - 1334.3 * var(--s)) / 2);
+}
+
+/* Outlined logo, centered behind the combs (its size isn't a straight
+   scale of desktop, so it is set in --u for each breakpoint). */
+.combs__logo img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: calc(336 * var(--u));
+  max-width: none;
+  height: auto;
+  translate: -50% -50%;
 }
 
 .combs__slot {
@@ -59,10 +73,80 @@
   rotate: 24.91deg;
 }
 
+/*
+  Idle float. Each slot bobs (translate) and sways (rotate) on two separate
+  loops with unrelated durations, so the combined motion never visibly
+  repeats. --dir sets whether a piece starts by rising (-1) or sinking (1);
+  negative delays start each one mid-cycle so they are out of step on load.
+  Amplitude is in --s units so mobile floats in proportion to its smaller scale.
+  The slot is animated, not the img, so the Figma tilt on the img is kept.
+*/
+.combs__slot--wide {
+  --float: 10;
+  --dir: -1;
+  --float-time: 6.4s;
+  --float-delay: -1.8s;
+  --tilt: 1.4deg;
+  --sway-time: 9.1s;
+  --sway-delay: -4.2s;
+}
+
+.combs__slot--brush {
+  --float: 12;
+  --dir: 1;
+  --float-time: 7.6s;
+  --float-delay: -5.1s;
+  --tilt: 1deg;
+  --sway-time: 11.3s;
+  --sway-delay: -2.7s;
+}
+
+.combs__slot--pick {
+  --float: 8;
+  --dir: -1;
+  --float-time: 5.3s;
+  --float-delay: -0.6s;
+  --tilt: 1.8deg;
+  --sway-time: 8.2s;
+  --sway-delay: -6.5s;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .combs__slot {
+    animation:
+      combs-float var(--float-time) var(--float-delay) ease-in-out infinite alternate,
+      combs-sway var(--sway-time) var(--sway-delay) ease-in-out infinite alternate;
+    will-change: translate, rotate;
+  }
+}
+
+@keyframes combs-float {
+  from {
+    translate: 0 calc(var(--dir) * var(--float) * -1 * var(--s));
+  }
+  to {
+    translate: 0 calc(var(--dir) * var(--float) * var(--s));
+  }
+}
+
+@keyframes combs-sway {
+  from {
+    rotate: calc(var(--dir) * var(--tilt) * -1);
+  }
+  to {
+    rotate: calc(var(--dir) * var(--tilt));
+  }
+}
+
 @media (min-width: 900px) {
   .combs {
     --s: var(--u);
-    /* In Figma the group sits slightly right of center. */
-    margin: calc(93.5 * var(--u)) 0 0 calc(50% - 633.1 * var(--u));
+  }
+
+  /* Desktop: 1225.7 wide, 104.4px down the 783px group. */
+  .combs__logo img {
+    top: calc(104.43 * var(--u));
+    width: calc(1225.66 * var(--u));
+    translate: -50% 0;
   }
 }

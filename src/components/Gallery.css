@@ -1,6 +1,6 @@
 .gallery {
   width: calc(351.3 * var(--u));
-  margin: calc(55 * var(--u)) auto 0;
+  margin: calc(60 * var(--u)) auto 0;
 }
 
 .gallery__track {
@@ -27,7 +27,7 @@
 @media (min-width: 900px) {
   .gallery {
     width: auto;
-    margin-top: calc(145.4 * var(--u));
+    margin-top: 0;
     overflow: hidden;
   }
 

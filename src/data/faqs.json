@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Do I need to book an appointment?",
+    "answer": "Yes, [book an appointment here](book) so we can serve you better. If you’d like we can check what appointment slots work best for you anytime."
+  },
+  {
+    "question": "When do you open?",
+    "answer": "{hours}"
+  },
+  {
+    "question": "Where are you located?",
+    "answer": "{address}."
+  },
+  {
+    "question": "Do you do home service?",
+    "answer": "Send us a [WhatsApp message](whatsapp) with what you have in mind and we’ll let you know what we can do."
+  }
+]

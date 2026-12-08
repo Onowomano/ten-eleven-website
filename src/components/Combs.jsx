@@ -6,6 +6,12 @@ import './Combs.css'
 export default function Combs() {
   return (
     <Reveal as="section" className="combs" aria-label="The Ten Eleven tools">
+      {/* Outlined logo behind the pieces. The mobile file keeps the stroke at
+          2px at its smaller size, rather than thinning the desktop one. */}
+      <picture className="combs__logo" aria-hidden="true">
+        <source media="(min-width: 900px)" srcSet="/images/brand/logo-outline.svg" />
+        <img src="/images/brand/logo-outline-sm.svg" alt="" width="336" height="172" loading="lazy" />
+      </picture>
       <div className="combs__slot combs__slot--wide">
         <img
           src="/images/combs/comb-2.webp"

@@ -1,0 +1,83 @@
+.button {
+  --border: 1.5px;
+  --pad: calc(16 * var(--u));
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 * var(--u));
+  padding: var(--pad);
+  border: var(--border) solid var(--ivory);
+  border-radius: 2px;
+  font-family: var(--font-cn);
+  font-size: calc(14 * var(--t));
+  line-height: 1;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition:
+    background-color 250ms ease,
+    color 250ms ease;
+}
+
+.button--lg {
+  font-size: calc(18 * var(--t));
+}
+
+/* Outline: fills on hover. */
+.button--outline {
+  color: var(--ivory);
+}
+
+.button--outline:hover,
+.button--outline:focus-visible {
+  background: var(--ivory);
+  color: var(--maroon);
+}
+
+/* Solid: empties on hover. In Figma it has no border, so the padding gives
+   the border's width back to keep the same outer size. */
+.button--solid {
+  padding: calc(var(--pad) - var(--border));
+  background: var(--ivory);
+  color: var(--maroon);
+}
+
+.button--solid:hover,
+.button--solid:focus-visible {
+  background: transparent;
+  color: var(--ivory);
+}
+
+/* Trim the label's box to cap height and baseline so the padding is measured
+   from the letters, not the line box. Browsers without support keep the
+   line-height: 1 box, which is a little taller. */
+.button__label {
+  text-box: trim-both cap alphabetic;
+}
+
+/* Icon is 1em: 16px beside 16px text, 20px beside 20px text, as in Figma. */
+.button__icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  transition: translate 250ms ease;
+}
+
+.button:hover .button__icon,
+.button:focus-visible .button__icon {
+  translate: 2px -2px;
+}
+
+@media (min-width: 900px) {
+  .button,
+  .button--lg {
+    font-size: calc(20 * var(--u));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .button__icon {
+    transition: none;
+  }
+}
