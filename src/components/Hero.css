@@ -53,7 +53,6 @@
   font-size: calc(26.35 * var(--t));
   line-height: calc(28 * var(--t));
   letter-spacing: -0.02em;
-  text-transform: uppercase;
 }
 
 /* Mobile: BOOK on the left, tagline on the right, under the photo. */

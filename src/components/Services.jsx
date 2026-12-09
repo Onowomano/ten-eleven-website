@@ -22,7 +22,7 @@ export default function Services() {
         </h2>
         <ol className="services__list">
           {POPULAR_SERVICES.map(({ name, fromPrice }, i) => (
-            <li key={name} className="services__row">
+            <li key={name} className="services__row reveal-item" style={{ '--i': i }}>
               <span className="services__num" aria-hidden="true">
                 {String(i + 1).padStart(2, '0')}
               </span>

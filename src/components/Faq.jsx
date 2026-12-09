@@ -130,7 +130,11 @@ export default function Faq() {
           {faqs.map(({ question, answer }, i) => {
             const open = i === openIndex
             return (
-              <div key={question} className={`faq__item ${open ? 'is-open' : ''}`}>
+              <div
+                key={question}
+                className={`faq__item reveal-item ${open ? 'is-open' : ''}`}
+                style={{ '--i': i }}
+              >
                 <h3 className="faq__heading">
                   <button
                     type="button"

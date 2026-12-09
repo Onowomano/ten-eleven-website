@@ -8,11 +8,10 @@
   padding: var(--pad);
   border: var(--border) solid var(--ivory);
   border-radius: 2px;
-  font-family: var(--font-cn);
+  font-family: var(--font-body);
   font-size: calc(14 * var(--t));
   line-height: 1;
   letter-spacing: -0.01em;
-  text-transform: uppercase;
   white-space: nowrap;
   transition:
     background-color 250ms ease,

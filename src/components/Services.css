@@ -13,24 +13,22 @@
   font-size: calc(42 * var(--t));
   line-height: calc(48 * var(--t));
   letter-spacing: -0.02em;
-  text-transform: uppercase;
 }
 
 .services__list {
   margin: calc(39 * var(--u)) 0 calc(64 * var(--u));
   padding: 0;
   list-style: none;
-  font-family: var(--font-cn);
+  font-family: var(--font-body);
   font-size: calc(20 * var(--t));
   line-height: calc(24 * var(--t));
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
+  letter-spacing: -0.01em;
 }
 
 .services__row {
   display: grid;
   grid-template-columns: calc(42 * var(--u)) 1fr;
-  grid-template-areas: 'num name' '. price';
+  grid-template-areas: "num name" ". price";
   align-items: baseline;
   column-gap: calc(20 * var(--u));
   row-gap: calc(4 * var(--u));
@@ -94,7 +92,7 @@
   /* Desktop: price at the end of the row, as in Figma's hidden price layer. */
   .services__row {
     grid-template-columns: calc(64 * var(--u)) 1fr auto;
-    grid-template-areas: 'num name price';
+    grid-template-areas: "num name price";
   }
 
   .services__price {

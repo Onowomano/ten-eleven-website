@@ -17,7 +17,6 @@
   line-height: calc(56 * var(--t));
   letter-spacing: -0.02em;
   text-align: center;
-  text-transform: uppercase;
 }
 
 .faq__item {
