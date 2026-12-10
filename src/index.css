@@ -74,6 +74,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* All copy displays in lowercase, including FAQs from the Google Sheet.
+   Buttons are listed because browsers reset text-transform on them. */
+body,
+button {
+  text-transform: lowercase;
+}
+
 /* Clip the bleeding pieces (combs, rotated services image) here rather than
    only on body: body's overflow is handed to the viewport, which mobile
    browsers don't treat as a hard clip, so the page widened and left a gap. */

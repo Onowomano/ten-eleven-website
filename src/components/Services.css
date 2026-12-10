@@ -57,7 +57,6 @@
   font-size: calc(16 * var(--t));
   line-height: calc(20 * var(--t));
   white-space: nowrap;
-  text-transform: none;
 }
 
 .services__cta .button__icon {
