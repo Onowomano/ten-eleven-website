@@ -1,0 +1,41 @@
+/* Gold text and icons with a shimmer that sweeps across them as one. */
+.shimmer {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+/* The mask is three times the content's width with the visible band in its
+   middle, so the band starts and ends each sweep outside the content. */
+.shimmer__sweep {
+  position: absolute;
+  inset: 0;
+  display: inherit;
+  align-items: inherit;
+  gap: inherit;
+  color: #ffe7a8;
+  pointer-events: none;
+  user-select: none;
+  mask: linear-gradient(105deg, transparent 42%, #000 50%, transparent 58%) 100% 0 / 300% 100%
+    no-repeat;
+  animation: shimmer-sweep 3.6s ease-in-out infinite;
+}
+
+/* Sweep, then rest before the next one. */
+@keyframes shimmer-sweep {
+  from {
+    mask-position: 100% 0;
+  }
+  60%,
+  to {
+    mask-position: 0% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer__sweep {
+    display: none;
+  }
+}

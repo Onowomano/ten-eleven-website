@@ -1,0 +1,167 @@
+.reviews {
+  display: flex;
+  flex-direction: column;
+  gap: calc(64 * var(--u));
+  /* The FAQ above brings its own bottom padding. */
+  padding: calc(20 * var(--u)) 0 calc(100 * var(--u));
+  text-align: center;
+}
+
+.reviews__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(8 * var(--u));
+}
+
+.reviews__rated,
+.reviews__rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(4 * var(--t));
+  font-size: calc(20 * var(--t));
+  line-height: calc(24 * var(--t));
+  letter-spacing: -0.02em;
+}
+
+.reviews__rated {
+  color: var(--gold);
+}
+
+/* Evens out the space either side: the star's icon has its own padding. */
+.reviews__rated .reviews__rating {
+  margin-right: calc(5 * var(--t));
+}
+
+/* The icon file used as a mask, so it takes the colour of its layer. */
+.reviews__star {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  mask: url("/images/icons/star.svg") center / contain no-repeat;
+}
+
+.reviews__title {
+  font-family: var(--font-cn);
+  font-size: calc(32 * var(--t));
+  line-height: calc(38 * var(--t));
+  letter-spacing: -0.02em;
+}
+
+.reviews__track {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(16 * var(--u));
+}
+
+.reviews__card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(42 * var(--u));
+  width: calc(335 * var(--u));
+  margin: 0;
+  padding: calc(32 * var(--u));
+  background: var(--ivory);
+  color: var(--charcoal);
+}
+
+.reviews__card--clone {
+  display: none;
+}
+
+/* A deeper gold than --gold, to stand out on the ivory card. */
+.reviews__card .reviews__rating {
+  color: #b5965c;
+}
+
+/* Takes the spare height, so ratings and names line up across the row. */
+.reviews__quote {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  margin: 0;
+  font-family: var(--font-cn);
+  /* Mobile: the same size as the FAQ answers. */
+  font-size: calc(24 * var(--t));
+  line-height: calc(28 * var(--t));
+}
+
+.reviews__name {
+  font-size: calc(24 * var(--t));
+  line-height: calc(30 * var(--t));
+}
+
+@media (min-width: 900px) {
+  .reviews {
+    padding-top: calc(100 * var(--u));
+  }
+
+  .reviews__title {
+    font-size: calc(56 * var(--u));
+    line-height: calc(64 * var(--u));
+  }
+
+  .reviews__row {
+    overflow: hidden;
+  }
+
+  .reviews__track {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 0;
+    width: max-content;
+    margin-left: calc(-7 * var(--u));
+    /* Per card, so the pace matches the gallery's however many there are. */
+    animation: reviews-drift calc(var(--cards) * 14.65s) linear infinite;
+  }
+
+  .reviews__row:hover .reviews__track {
+    animation-play-state: paused;
+  }
+
+  .reviews__card,
+  .reviews__card--clone {
+    display: flex;
+    flex: none;
+    width: calc(442 * var(--u));
+    /* Trailing gap on every card keeps the -50% loop seamless. */
+    margin-right: calc(64 * var(--u));
+    padding: calc(48 * var(--u));
+  }
+
+  .reviews__quote {
+    font-size: calc(32 * var(--u));
+    line-height: calc(38 * var(--u));
+  }
+}
+
+@keyframes reviews-drift {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* No drifting: let people scroll the row themselves instead. */
+@media (min-width: 900px) and (prefers-reduced-motion: reduce) {
+  .reviews__row {
+    overflow-x: auto;
+  }
+
+  .reviews__track {
+    animation: none;
+    gap: calc(64 * var(--u));
+    margin-inline: auto;
+  }
+
+  .reviews__card {
+    margin-right: 0;
+  }
+
+  .reviews__card--clone {
+    display: none;
+  }
+}

@@ -10,7 +10,7 @@
 */
 .hero {
   --hero-pad: calc(110 * var(--u));
-  --below: calc(96 * var(--u));
+  --below: calc(150 * var(--u));
   --img-h-max: calc(410 * var(--u));
   --img-h-min: calc(300 * var(--u));
   --vh: 100vh;
@@ -55,7 +55,7 @@
   letter-spacing: -0.02em;
 }
 
-/* Mobile: BOOK on the left, tagline on the right, under the photo. */
+/* Mobile: buttons stacked on the left, tagline on the right, under the photo. */
 .hero__meta {
   display: flex;
   flex-direction: row-reverse;
@@ -72,8 +72,20 @@
   letter-spacing: -0.02em;
 }
 
-.hero__cta {
+.hero__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(8 * var(--u));
   margin-top: calc(8 * var(--u));
+}
+
+/* Condensed labels, as in Figma: in the regular width the pair runs into the
+   tagline on mobile and the photo on desktop. The padding gives the outline
+   button's border back so both buttons are the same height. */
+.hero__actions .button {
+  padding: calc(var(--pad) - var(--border));
+  font-family: var(--font-cn);
 }
 
 @media (min-width: 900px) {
@@ -106,16 +118,19 @@
   .hero__tagline {
     position: absolute;
     right: calc(50% - 620 * var(--u));
-    bottom: calc(125 * var(--u) + var(--img-h) * 0.099);
+    bottom: calc(125 * var(--u) + var(--img-h) * 0.055);
     width: calc(277 * var(--u));
     font-size: calc(20 * var(--u));
     line-height: calc(26 * var(--u));
     text-align: right;
   }
 
-  .hero__cta {
+  .hero__actions {
     position: absolute;
-    top: calc(var(--hero-pad) + var(--img-h) * 0.9566);
+    flex-direction: row;
+    gap: calc(16 * var(--u));
+    /* 33.6px under the two-line headline, which is centered at 0.477. */
+    top: calc(var(--hero-pad) + var(--img-h) * 0.477 + 101.6 * var(--u));
     left: calc(50% - 620 * var(--u));
     margin: 0;
   }

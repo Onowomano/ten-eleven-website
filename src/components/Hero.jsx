@@ -55,12 +55,12 @@ export default function Hero() {
     () => {
       // Reduced motion: no split, no animation; the CSS never hides the text.
       gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
-        // The last of the 7 headline words starts at ~0.5s; the tagline and
-        // button pick up there.
+        // The last of the 5 headline words starts at ~0.4s; the tagline and
+        // buttons pick up there.
         revealImage(root.current.querySelector(".hero__image"));
         revealWords(".hero__title", { delay: 0.15, stagger: 0.06 });
         revealWords(".hero__tagline", { delay: 0.55, stagger: 0.035 });
-        gsap.from(".hero__cta", {
+        gsap.from(".hero__actions", {
           autoAlpha: 0,
           y: 16,
           duration: 0.9,
@@ -75,8 +75,8 @@ export default function Hero() {
   return (
     <section id="home" ref={root} className="hero">
       <h1 className="hero__title">
-        A premium salon rooted in craft, creativity and community without
-        sacrificing care.
+        Beautiful hair, <br />
+        booked in minutes.
       </h1>
       {/* Wiped in top to bottom by revealImage() rather than faded, so the
           page's largest paint is never transparent. */}
@@ -91,12 +91,17 @@ export default function Hero() {
       </div>
       <div className="hero__meta">
         <p className="hero__tagline">
-          Specialised in natural hair care, sew-ins, colouring, wigs, braids,
-          locs and so much more.
+          Braids, installs, locs, colour and treatments at Ten Eleven Salon, Eko
+          Court Drive. Pick your service online, choose a slot, walk in ready.
         </p>
-        <Button href={LINKS.book} variant="solid" icon className="hero__cta">
-          Book a service
-        </Button>
+        <div className="hero__actions">
+          <Button href={LINKS.book} variant="solid" icon>
+            Book an appointment
+          </Button>
+          <Button href={LINKS.whatsapp} whatsapp>
+            Message us
+          </Button>
+        </div>
       </div>
     </section>
   );

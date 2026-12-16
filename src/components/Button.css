@@ -9,17 +9,13 @@
   border: var(--border) solid var(--ivory);
   border-radius: 2px;
   font-family: var(--font-body);
-  font-size: calc(14 * var(--t));
+  font-size: calc(16 * var(--t));
   line-height: 1;
   letter-spacing: -0.01em;
   white-space: nowrap;
   transition:
     background-color 250ms ease,
     color 250ms ease;
-}
-
-.button--lg {
-  font-size: calc(18 * var(--t));
 }
 
 /* Outline: fills on hover. */
@@ -47,6 +43,20 @@
   color: var(--ivory);
 }
 
+/* Maroon: the solid button for ivory surfaces. Also empties on hover. */
+.button--maroon {
+  padding: calc(var(--pad) - var(--border));
+  border-color: var(--maroon);
+  background: var(--maroon);
+  color: var(--ivory);
+}
+
+.button--maroon:hover,
+.button--maroon:focus-visible {
+  background: transparent;
+  color: var(--maroon);
+}
+
 /* Trim the label's box to cap height and baseline so the padding is measured
    from the letters, not the line box. Browsers without support keep the
    line-height: 1 box, which is a little taller. */
@@ -62,14 +72,23 @@
   transition: translate 250ms ease;
 }
 
+/* The icon file is used as a mask so it takes the label's colour, including on
+   hover, where the file's own white would vanish into the ivory fill. */
+.button__whatsapp {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  mask: url("/images/icons/whatsapp.svg") center / contain no-repeat;
+}
+
 .button:hover .button__icon,
 .button:focus-visible .button__icon {
   translate: 2px -2px;
 }
 
 @media (min-width: 900px) {
-  .button,
-  .button--lg {
+  .button {
     font-size: calc(20 * var(--u));
   }
 }

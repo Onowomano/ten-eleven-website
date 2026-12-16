@@ -1,0 +1,36 @@
+/* Gold link: a label and chevron that shimmer as one (see Shimmer.jsx). */
+.shimmer-link {
+  gap: calc(2 * var(--u));
+  font-family: var(--font-cn);
+  letter-spacing: -0.02em;
+  font-size: calc(20 * var(--t));
+  line-height: calc(28 * var(--t));
+}
+
+/* The icon file used as a mask, so it takes the colour of its layer. */
+.shimmer-link__chevron {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  background: currentColor;
+  mask: url("/images/icons/chevron-right.svg") center / contain no-repeat;
+  transition: translate 250ms ease;
+}
+
+.shimmer-link:hover .shimmer-link__chevron,
+.shimmer-link:focus-visible .shimmer-link__chevron {
+  translate: 3px 0;
+}
+
+@media (min-width: 900px) {
+  .shimmer-link {
+    font-size: calc(24 * var(--u));
+    line-height: calc(28 * var(--u));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer-link__chevron {
+    transition: none;
+  }
+}

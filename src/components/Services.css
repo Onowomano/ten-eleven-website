@@ -1,38 +1,40 @@
 .services {
   position: relative;
-  padding: calc(127.75 * var(--u)) 0;
+  padding: calc(100 * var(--u)) 0;
+  font-family: var(--font-cn);
+  letter-spacing: -0.02em;
 }
 
+/* Above the comb, which passes behind the text. */
 .services__content {
+  position: relative;
   width: calc(335 * var(--u));
   margin-inline: auto;
 }
 
 .services__title {
-  font-family: var(--font-cn);
   font-size: calc(42 * var(--t));
-  line-height: calc(48 * var(--t));
-  letter-spacing: -0.02em;
+  line-height: calc(46 * var(--t));
+}
+
+.services__link {
+  margin-top: calc(16 * var(--u));
 }
 
 .services__list {
-  margin: calc(39 * var(--u)) 0 calc(64 * var(--u));
+  margin: calc(40 * var(--u)) 0 0;
   padding: 0;
   list-style: none;
-  font-family: var(--font-body);
-  font-size: calc(20 * var(--t));
+  font-size: calc(18 * var(--t));
   line-height: calc(24 * var(--t));
-  letter-spacing: -0.01em;
 }
 
 .services__row {
   display: grid;
-  grid-template-columns: calc(42 * var(--u)) 1fr;
-  grid-template-areas: "num name" ". price";
+  grid-template-columns: calc(36 * var(--u)) 1fr auto;
   align-items: baseline;
-  column-gap: calc(20 * var(--u));
-  row-gap: calc(4 * var(--u));
-  padding: calc(20 * var(--u)) 0;
+  column-gap: calc(10 * var(--u));
+  padding: calc(18 * var(--u)) 0;
   border-bottom: 1.5px solid var(--ivory);
 }
 
@@ -40,27 +42,13 @@
   border-bottom: 0;
 }
 
-/* The number column is 42px wide including its 20px right padding. */
+/* The number column includes the gap after it. */
 .services__num {
-  grid-area: num;
-  margin-right: calc(-20 * var(--u));
+  margin-right: calc(-10 * var(--u));
 }
 
-.services__name {
-  grid-area: name;
-}
-
-/* Mobile: price on its own line under the name, so names stay on one line. */
 .services__price {
-  grid-area: price;
-  color: var(--gold);
-  font-size: calc(16 * var(--t));
-  line-height: calc(20 * var(--t));
   white-space: nowrap;
-}
-
-.services__cta .button__icon {
-  display: none;
 }
 
 /* Desktop decoration: the afro pick lying on its side, off the left edge. */
@@ -70,54 +58,77 @@
 
 @media (min-width: 900px) {
   .services {
-    padding: calc(151.75 * var(--u)) 0;
+    padding-bottom: calc(160 * var(--u));
   }
 
+  /* Figma: two equal columns, 117px in from the left of the 1440 frame. */
   .services__content {
-    width: calc(836 * var(--u));
-    margin: 0 calc(50% - 620 * var(--u)) 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: calc(140 * var(--u));
+    align-items: start;
+    width: calc(1187.8 * var(--u));
+    margin: 0 0 0 calc(50% - 603 * var(--u));
   }
 
   .services__title {
-    font-size: calc(42 * var(--u));
-    line-height: calc(48 * var(--u));
+    font-size: calc(64 * var(--u));
+    line-height: calc(68 * var(--u));
+    white-space: nowrap;
+  }
+
+  .services__link {
+    margin-top: calc(20 * var(--u));
   }
 
   .services__list {
-    font-size: calc(20 * var(--u));
-    line-height: calc(24 * var(--u));
+    margin: 0;
+    font-size: calc(24 * var(--u));
+    line-height: calc(28 * var(--u));
   }
 
-  /* Desktop: price at the end of the row, as in Figma's hidden price layer. */
   .services__row {
-    grid-template-columns: calc(64 * var(--u)) 1fr auto;
-    grid-template-areas: "num name price";
-  }
-
-  .services__price {
-    color: inherit;
-    font-size: inherit;
-    line-height: inherit;
-  }
-
-  .services__cta .button__icon {
-    display: block;
+    grid-template-columns: calc(74 * var(--u)) 1fr auto;
+    padding-block: calc(20 * var(--u));
   }
 
   /*
-    Figma: a 382.8 x 685.8 image turned 90deg, its visual box starting
-    231.2px off the left edge and centered vertically. Rotation is about the
-    center, so the unrotated box sits where that center lands.
+    The comb's visual box in Figma (685.8 x 382.8, after a 90deg turn). Placed
+    from the screen's edge, not the frame's, so it bleeds off on wide screens.
   */
   .services__comb {
-    display: block;
+    display: grid;
+    /* Centers the image even though it is taller than the box before turning. */
+    place-content: center;
     position: absolute;
-    top: 50%;
-    left: calc(50% - 720 * var(--u) - 79.7 * var(--u));
+    top: calc(406 * var(--u));
+    left: calc(-94.5 * var(--u));
+    width: calc(685.8 * var(--u));
+    height: calc(382.8 * var(--u));
+    pointer-events: none;
+  }
+
+  .services__comb img {
     width: calc(382.8 * var(--u));
     max-width: none;
     height: auto;
-    transform: translateY(-50%) rotate(90deg);
-    pointer-events: none;
+    rotate: 90deg;
+  }
+}
+
+/* The comb glides in from the left edge; the slide replaces Reveal's fade up. */
+.services__comb.reveal {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .services__comb img {
+    translate: calc(-600 * var(--u)) 0;
+    transition: translate 900ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .services__comb.is-visible img {
+    translate: 0 0;
   }
 }

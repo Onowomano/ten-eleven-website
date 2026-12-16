@@ -81,6 +81,23 @@ button {
   text-transform: lowercase;
 }
 
+/* Ivory text keeps the solid button's maroon label readable when selected. */
+::selection {
+  background-color: #652f22;
+  color: var(--ivory);
+}
+
+/* Gold (--gold) dot cursor, 20px, with its hotspot in the middle. Set on every
+   element so links and buttons don't swap back to the hand or text cursor. */
+*,
+*::before,
+*::after {
+  cursor:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20'%3E%3Ccircle cx='10' cy='10' r='10' fill='%23c5a983'/%3E%3C/svg%3E")
+      10 10,
+    auto;
+}
+
 /* Clip the bleeding pieces (combs, rotated services image) here rather than
    only on body: body's overflow is handed to the viewport, which mobile
    browsers don't treat as a hard clip, so the page widened and left a gap. */

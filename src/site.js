@@ -8,6 +8,10 @@ export const LINKS = {
   email: 'mailto:teneleven.salon@gmail.com',
 }
 
+// Google Maps > Share > Embed a map, for the salon's listing.
+export const MAP_EMBED =
+  'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.6684801635697!2d3.4207055758930593!3d6.436608293554628!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf5b367d16985%3A0xbdf6d5ee5d7bd21b!2sTen%20Eleven%20Salon!5e0!3m2!1sen!2sng!4v1797459033544!5m2!1sen!2sng'
+
 export const CONTACT = {
   phone: '+234 913 171 9490',
   instagram: '@teneleven.salon',
@@ -35,19 +39,25 @@ export { HOURS }
 /*
   Opening hours live in src/data/hours.json; everything below is built from
   them. Consecutive days with the same time are grouped, starting the week on
-  Monday, and closed days come last.
+  Monday; the footer and FAQ then put closed days last.
 */
 const mondayFirst = [...HOURS.slice(1), HOURS[0]]
 const isClosed = ({ time }) => time.toLowerCase() === 'closed'
 
-const HOUR_GROUPS = mondayFirst
-  .reduce((groups, entry) => {
-    const last = groups.at(-1)
-    if (last && last.time === entry.time) last.days.push(entry.day)
-    else groups.push({ time: entry.time, days: [entry.day] })
-    return groups
-  }, [])
-  .sort((a, b) => isClosed(a) - isClosed(b))
+const WEEK_GROUPS = mondayFirst.reduce((groups, entry) => {
+  const last = groups.at(-1)
+  if (last && last.time === entry.time) last.days.push(entry.day)
+  else groups.push({ time: entry.time, days: [entry.day] })
+  return groups
+}, [])
+
+const HOUR_GROUPS = [...WEEK_GROUPS].sort((a, b) => isClosed(a) - isClosed(b))
+
+// Location section, in week order: { days: 'Tuesday - Saturday', time: '10:00 am – 5:00 pm' }
+export const HOURS_TABLE = WEEK_GROUPS.map(({ time, days }) => ({
+  days: days.length === 1 ? days[0] : `${days[0]} - ${days.at(-1)}`,
+  time: time.replace(/\s*(AM|PM)/gi, (_, ampm) => ` ${ampm.toLowerCase()}`).replace(' - ', ' – '),
+}))
 
 // Footer: ['Tue - Sat, 10:00AM - 5:00PM', 'Sun, 2:00PM - 5:00PM', 'Mon, Closed']
 const short = (day) => day.slice(0, 3)

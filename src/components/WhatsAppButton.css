@@ -1,0 +1,30 @@
+/* Sits above the page but below the header (50) and brand menu (100). */
+.whatsapp-button {
+  position: fixed;
+  z-index: 40;
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  padding: 12px;
+  border-radius: 999px;
+  background: #25d366;
+  transition: scale 250ms ease;
+}
+
+.whatsapp-button:hover,
+.whatsapp-button:focus-visible {
+  scale: 1.06;
+}
+
+@media (min-width: 900px) {
+  .whatsapp-button {
+    right: calc(53 * var(--u));
+    padding: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .whatsapp-button {
+    transition: none;
+  }
+}

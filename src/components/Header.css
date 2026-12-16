@@ -24,6 +24,14 @@
   height: auto;
 }
 
+/* Mobile: smaller than the page's other buttons, to suit the bar. The extra
+   class outranks Button.css whatever order the stylesheets load in. */
+@media (max-width: 899.98px) {
+  .header .header__book {
+    font-size: calc(14 * var(--t));
+  }
+}
+
 @media (min-width: 900px) {
   /* Nav left, lockup centered, BOOK right. */
   .header {

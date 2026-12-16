@@ -1,25 +1,28 @@
-import POPULAR_SERVICES from 'virtual:popular-services'
+import { POPULAR_SERVICES } from '../data/popularServices.js'
 import { LINKS } from '../site.js'
-import Button from './Button.jsx'
 import Reveal from './Reveal.jsx'
+import ShimmerLink from './ShimmerLink.jsx'
 import './Services.css'
 
 export default function Services() {
   return (
     <section id="services" className="services" aria-labelledby="services-title">
-      <img
-        className="services__comb"
-        src="/images/combs/comb-1.webp"
-        alt=""
-        width="383"
-        height="686"
-        loading="lazy"
-      />
+      {/* Reveal watches this still wrapper; the image inside slides in from
+          off-screen, where it could not trigger its own entrance. */}
+      <Reveal className="services__comb">
+        <img src="/images/combs/comb-1.webp" alt="" width="383" height="686" loading="lazy" />
+      </Reveal>
       <Reveal className="services__content">
-        <h2 id="services-title" className="services__title">
-          Popular <br className="mobile-only" />
-          services
-        </h2>
+        <div className="services__intro">
+          <h2 id="services-title" className="services__title">
+            Eight ways we <br />
+            look after your hair
+          </h2>
+          {/* Same destination as BOOK: the booking menu lists every service and price. */}
+          <ShimmerLink className="services__link" href={LINKS.book}>
+            View services &amp; pricing
+          </ShimmerLink>
+        </div>
         <ol className="services__list">
           {POPULAR_SERVICES.map(({ name, fromPrice }, i) => (
             <li key={name} className="services__row reveal-item" style={{ '--i': i }}>
@@ -31,10 +34,6 @@ export default function Services() {
             </li>
           ))}
         </ol>
-        {/* Same destination as BOOK: the booking menu lists every service and price. */}
-        <Button href={LINKS.book} size="lg" icon className="services__cta">
-          View services &amp; pricing
-        </Button>
       </Reveal>
     </section>
   )

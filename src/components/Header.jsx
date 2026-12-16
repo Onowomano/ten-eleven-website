@@ -47,7 +47,7 @@ export default function Header() {
         <img src="/images/brand/lockup.svg" alt="" width="84" height="64" />
       </a>
       <Button href={LINKS.book} className="header__book">
-        Book
+        Book now
       </Button>
       {menuAt && <BrandMenu position={menuAt} onClose={closeMenu} />}
     </header>

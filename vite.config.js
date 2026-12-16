@@ -1,30 +1,5 @@
-import fs from 'node:fs'
-import { fileURLToPath } from 'node:url'
 import react from '@vitejs/plugin-react'
 import { defineConfig, loadEnv } from 'vite'
-import { buildPopularServices } from './src/data/popularServices.js'
-
-const SERVICES_JSON = fileURLToPath(new URL('./src/data/services.json', import.meta.url))
-
-/*
-  `import POPULAR_SERVICES from 'virtual:popular-services'` gives the six
-  landing-page rows, worked out here from services.json. A missing category
-  stops the build; in dev, editing services.json reloads the rows.
-*/
-function popularServices() {
-  const id = 'virtual:popular-services'
-  const resolved = `\0${id}`
-  return {
-    name: 'popular-services',
-    resolveId: (source) => (source === id ? resolved : undefined),
-    load(source) {
-      if (source !== resolved) return
-      this.addWatchFile(SERVICES_JSON)
-      const services = JSON.parse(fs.readFileSync(SERVICES_JSON, 'utf8'))
-      return `export default ${JSON.stringify(buildPopularServices(services))}`
-    },
-  }
-}
 
 /*
   Link previews (WhatsApp, Instagram, Facebook…) need absolute URLs, so
@@ -61,7 +36,7 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_')
   const url = (env.VITE_SITE_URL ?? '').replace(/\/+$/, '')
   return {
-    plugins: [react(), popularServices(), siteUrl(url)],
+    plugins: [react(), siteUrl(url)],
     // The prerender build (src/entry-server.jsx) runs in Node, which can't
     // import gsap's untyped ES module files directly, so bundle them in.
     ssr: { noExternal: ['gsap', '@gsap/react'] },

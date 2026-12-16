@@ -1,0 +1,108 @@
+.location {
+  /* The reviews above bring their own bottom padding. */
+  padding: calc(20 * var(--u)) 0 calc(100 * var(--u));
+  font-family: var(--font-cn);
+  letter-spacing: -0.02em;
+}
+
+.location__content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(64 * var(--u));
+  width: calc(335 * var(--u));
+  margin-inline: auto;
+}
+
+.location__title {
+  font-size: calc(32 * var(--t));
+  line-height: 1;
+}
+
+.location__hours {
+  margin: calc(28 * var(--u)) 0 calc(48 * var(--u));
+  font-size: calc(20 * var(--t));
+  line-height: calc(24 * var(--t));
+}
+
+/* The times start 20px past the middle, as in Figma. */
+.location__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: calc(20 * var(--u));
+  padding: calc(20 * var(--u)) 0;
+  border-bottom: 1.5px solid var(--ivory);
+  white-space: nowrap;
+}
+
+.location__row dd {
+  margin: 0;
+}
+
+/* Condensed label, as on the hero's buttons. */
+.location__button {
+  font-family: var(--font-cn);
+}
+
+/* Mobile: just the map, a square as wide as the content. */
+.location__photo {
+  display: none;
+}
+
+.location__map {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  border: 0;
+  border-radius: calc(5.3 * var(--u));
+}
+
+@media (min-width: 900px) {
+  .location {
+    padding-top: calc(100 * var(--u));
+  }
+
+  .location__content {
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    width: calc(1240 * var(--u));
+  }
+
+  .location__info {
+    flex: none;
+    width: calc(477 * var(--u));
+  }
+
+  .location__title {
+    font-size: calc(56 * var(--u));
+    line-height: calc(64 * var(--u));
+  }
+
+  /* Desktop: the tilted photo, with the map laid over its lower half. */
+  .location__visual {
+    position: relative;
+    flex: 1;
+    height: calc(727.3 * var(--u));
+  }
+
+  .location__photo {
+    display: block;
+    position: absolute;
+    top: calc(33.2 * var(--u));
+    left: calc(81.2 * var(--u));
+    width: calc(661 * var(--u));
+    height: calc(661 * var(--u));
+    object-fit: cover;
+    rotate: 6.08deg;
+  }
+
+  .location__map {
+    position: absolute;
+    top: calc(369 * var(--u));
+    left: 0;
+    width: calc(712 * var(--u));
+    height: calc(310 * var(--u));
+    aspect-ratio: auto;
+    border-radius: calc(12 * var(--u));
+  }
+}

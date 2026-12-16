@@ -1,0 +1,147 @@
+/*
+  Two ivory panels stacked as a staircase: the first stops --step short of the
+  right edge, the second starts --step in from the left.
+*/
+.booking {
+  --step: calc(24 * var(--u));
+  --pad: calc(24 * var(--u));
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(64 * var(--u));
+  /* The FAQ below brings its own top padding. */
+  padding: calc(100 * var(--u)) 0 calc(20 * var(--u));
+}
+
+.booking__card {
+  width: calc(335 * var(--u));
+  color: var(--charcoal);
+}
+
+.booking__intro,
+.booking__steps {
+  padding: var(--pad);
+  background: var(--ivory);
+}
+
+.booking__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: calc(20 * var(--u));
+  margin-right: var(--step);
+}
+
+.booking__title {
+  font-family: var(--font-cn);
+  font-size: calc(32 * var(--t));
+  line-height: calc(38 * var(--t));
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+/* Condensed label, as on the hero's buttons. */
+.booking__button {
+  font-family: var(--font-cn);
+}
+
+/* Pulled up 1px (and padded back) so no maroon hairline shows between the
+   panels when their edges land on fractions of a pixel. */
+.booking__steps {
+  --gap: calc(8 * var(--u));
+  --line: calc(20 * var(--u));
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: calc(var(--line) + 2 * var(--gap));
+  margin: -1px 0 0 var(--step);
+  padding-top: calc(var(--pad) + 1px);
+  list-style: none;
+}
+
+.booking__step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(8 * var(--u));
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Gold line to the next step, in the middle of the column gap. */
+.booking__step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: calc(50% - 0.75px);
+  left: calc(100% + var(--gap));
+  width: var(--line);
+  height: 1.5px;
+  background: var(--gold);
+}
+
+.booking__num {
+  font-family: var(--font-cn);
+  font-size: calc(32 * var(--t));
+  line-height: calc(38 * var(--t));
+  letter-spacing: -0.02em;
+}
+
+.booking__label {
+  font-size: calc(16 * var(--t));
+  line-height: calc(20 * var(--t));
+  letter-spacing: -0.02em;
+}
+
+.booking__chat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(8 * var(--u));
+}
+
+.booking__prompt {
+  font-size: calc(16 * var(--t));
+  line-height: calc(22 * var(--t));
+  letter-spacing: -0.02em;
+}
+
+@media (min-width: 900px) {
+  .booking {
+    --step: calc(160 * var(--u));
+    --pad: calc(48 * var(--u));
+
+    padding-bottom: calc(100 * var(--u));
+  }
+
+  .booking__card {
+    width: calc(1240 * var(--u));
+  }
+
+  .booking__intro {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .booking__title,
+  .booking__num {
+    font-size: calc(56 * var(--u));
+    line-height: calc(64 * var(--u));
+  }
+
+  .booking__steps {
+    --gap: calc(28 * var(--u));
+    --line: calc(100 * var(--u));
+  }
+
+  .booking__label {
+    font-size: calc(24 * var(--u));
+    line-height: calc(28 * var(--u));
+  }
+
+  .booking__prompt {
+    font-size: calc(20 * var(--u));
+    line-height: calc(24 * var(--u));
+  }
+}
