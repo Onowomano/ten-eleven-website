@@ -1,18 +1,19 @@
 /*
   Above the fold: the photo's height (--img-h) is capped so the header,
-  photo and button fit in the smallest viewport height (svh, i.e. with mobile
+  photo, tagline and buttons all fit in the smallest viewport height (svh, i.e. with mobile
   browser chrome showing). On tall screens it stays at its Figma size; on
   short ones it shrinks, down to a floor. The text around it is placed in
   proportion to the photo so the composition holds as it scales.
 
   --hero-pad  gap between header and photo
-  --below     space kept under the photo for the button row
+  --below     space kept under the photo (on mobile, the tagline, both buttons
+              and 20px to the bottom of the screen)
 */
 .hero {
-  --hero-pad: calc(110 * var(--u));
-  --below: calc(150 * var(--u));
+  --hero-pad: calc(42 * var(--u));
+  --below: calc(258 * var(--u));
   --img-h-max: calc(410 * var(--u));
-  --img-h-min: calc(300 * var(--u));
+  --img-h-min: calc(150 * var(--u));
   --vh: 100vh;
   --img-h: clamp(
     var(--img-h-min),
@@ -55,33 +56,30 @@
   letter-spacing: -0.02em;
 }
 
-/* Mobile: buttons stacked on the left, tagline on the right, under the photo. */
+/* Mobile: tagline, then full-width stacked buttons, under the photo. */
 .hero__meta {
   display: flex;
-  flex-direction: row-reverse;
-  justify-content: space-between;
-  align-items: flex-start;
+  flex-direction: column;
+  gap: calc(32 * var(--u));
   width: calc(335 * var(--u));
-  margin: calc(24 * var(--u)) auto 0;
+  margin: calc(18 * var(--u)) auto 0;
 }
 
 .hero__tagline {
-  width: calc(154 * var(--u));
-  font-size: calc(14 * var(--t));
-  line-height: calc(16 * var(--t));
+  width: calc(255.5 * var(--t));
+  font-size: calc(16 * var(--t));
+  line-height: calc(20 * var(--t));
   letter-spacing: -0.02em;
 }
 
 .hero__actions {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: calc(8 * var(--u));
-  margin-top: calc(8 * var(--u));
+  gap: calc(12 * var(--u));
 }
 
 /* Condensed labels, as in Figma: in the regular width the pair runs into the
-   tagline on mobile and the photo on desktop. The padding gives the outline
+   photo on desktop. The padding gives the outline
    button's border back so both buttons are the same height. */
 .hero__actions .button {
   padding: calc(var(--pad) - var(--border));
@@ -132,7 +130,6 @@
     /* 33.6px under the two-line headline, which is centered at 0.477. */
     top: calc(var(--hero-pad) + var(--img-h) * 0.477 + 101.6 * var(--u));
     left: calc(50% - 620 * var(--u));
-    margin: 0;
   }
 }
 
