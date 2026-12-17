@@ -1,4 +1,3 @@
-import Booking from './components/Booking.jsx'
 import Combs from './components/Combs.jsx'
 import Faq from './components/Faq.jsx'
 import Footer from './components/Footer.jsx'
@@ -18,7 +17,7 @@ export default function App() {
         <Hero />
         <Services />
         <Gallery />
-        <Booking />
+        {/* Booking section (components/Booking.jsx) is hidden for now. */}
         <Faq />
         <Reviews />
         <Location />
