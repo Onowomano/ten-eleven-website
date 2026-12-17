@@ -55,8 +55,8 @@ export default function Hero() {
     () => {
       // Reduced motion: no split, no animation; the CSS never hides the text.
       gsap.matchMedia().add("(prefers-reduced-motion: no-preference)", () => {
-        // The last of the 5 headline words starts at ~0.4s; the tagline and
-        // buttons pick up there.
+        // The last of the 12 headline words starts at ~0.8s; the tagline and
+        // buttons come in while it finishes.
         revealImage(root.current.querySelector(".hero__image"));
         revealWords(".hero__title", { delay: 0.15, stagger: 0.06 });
         revealWords(".hero__tagline", { delay: 0.55, stagger: 0.035 });
@@ -75,8 +75,8 @@ export default function Hero() {
   return (
     <section id="home" ref={root} className="hero">
       <h1 className="hero__title">
-        Beautiful hair, <br />
-        booked in minutes.
+        A premium salon rooted in craft, creativity and community without
+        sacrificing care.
       </h1>
       {/* Wiped in top to bottom by revealImage() rather than faded, so the
           page's largest paint is never transparent. */}
@@ -91,8 +91,8 @@ export default function Hero() {
       </div>
       <div className="hero__meta">
         <p className="hero__tagline">
-          Braids, installs, locs, colour and treatments at Ten Eleven Salon, Eko
-          Court Drive. Pick your service online, choose a slot, walk in ready.
+          Specialised in natural hair care, sew-ins, colouring, wigs, braids,
+          locs and so much more.
         </p>
         <div className="hero__actions">
           <Button href={LINKS.book} variant="solid" icon>

@@ -11,7 +11,7 @@
 */
 .hero {
   --hero-pad: calc(42 * var(--u));
-  --below: calc(258 * var(--u));
+  --below: calc(238 * var(--u));
   --img-h-max: calc(410 * var(--u));
   --img-h-min: calc(150 * var(--u));
   --vh: 100vh;
@@ -127,8 +127,8 @@
     position: absolute;
     flex-direction: row;
     gap: calc(16 * var(--u));
-    /* 33.6px under the two-line headline, which is centered at 0.477. */
-    top: calc(var(--hero-pad) + var(--img-h) * 0.477 + 101.6 * var(--u));
+    /* 33.6px under the five-line headline, which is centered at 0.477. */
+    top: calc(var(--hero-pad) + var(--img-h) * 0.477 + 203.6 * var(--u));
     left: calc(50% - 620 * var(--u));
   }
 }
